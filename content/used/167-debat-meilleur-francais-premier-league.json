@@ -1,0 +1,52 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT",
+  "title": "Le plus grand Français de l'histoire de la Premier League ?",
+  "sub": "Trois légendes. Un seul trône."
+ },
+ "candidates": [
+  {
+   "name": "Henry",
+   "short": "HENRY",
+   "color": "red",
+   "sub": "Arsenal",
+   "facts": [
+    "175 buts en Premier League, 4 Souliers d'or.",
+    "Champion d'Angleterre en 2002 et 2004."
+   ]
+  },
+  {
+   "name": "Cantona",
+   "short": "CANTONA",
+   "color": "gold",
+   "sub": "Manchester United",
+   "facts": [
+    "4 titres de champion en 5 saisons à Old Trafford.",
+    "Membre du Hall of Fame de la Premier League."
+   ]
+  },
+  {
+   "name": "Kanté",
+   "short": "KANTÉ",
+   "color": "blue",
+   "sub": "Leicester · Chelsea",
+   "facts": [
+    "Champion en 2016 avec Leicester, puis en 2017 avec Chelsea.",
+    "Élu joueur de l'année PFA en 2017."
+   ]
+  }
+ ],
+ "end_sub": "Henry, Cantona ou Kanté ? Un seul nom en commentaire.",
+ "end_note": "Un autre nom ? Défends-le.",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.arsenal.com/news/watch-all-175-thierry-henrys-league-goals",
+  "https://premierleague.com/players/1659",
+  "https://www.premierleague.com/en/events/hall-of-fame/inductees/thierry-henry",
+  "https://www.premierleague.com/en/events/hall-of-fame/inductees/eric-cantona",
+  "https://www.guinnessworldrecords.com/world-records/472278-most-consecutive-premier-league-medals-won-by-an-individual-player-at-different-c",
+  "https://www.thepfa.com/news/2017/4/23/ngolo-kante-wins-pfa-players-player-of-the-year"
+ ],
+ "caption": "Henry, Cantona ou Kanté : le plus grand Français de Premier League ? 🇫🇷👇\n#premierleague #henry #cantona #kante #equipedefrance #football #foot #footballtiktok #pourtoi"
+}

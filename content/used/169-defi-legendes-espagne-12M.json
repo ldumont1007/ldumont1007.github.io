@@ -1,0 +1,21 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de l'Espagne",
+ "tiers": [
+  {"price": 6, "names": ["Xavi", "Iniesta", "Casillas"]},
+  {"price": 4, "names": ["Raúl", "Puyol", "Ramos"]},
+  {"price": 2, "names": ["Villa", "Busquets", "Torres"]}
+ ],
+ "trap": ["Xavi", "Iniesta"],
+ "pick": ["Casillas", "Puyol", "Villa"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Iniesta · Ramos · Torres",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Spain_national_football_team",
+  "https://en.wikipedia.org/wiki/List_of_Spain_international_footballers"
+ ],
+ "caption": "12M pour 3 légendes de la Roja. Xavi ou Iniesta ? Ton trio 👇\n#espagne #laroja #iniesta #xavi #defifoot #football #foot #footballtiktok #pourtoi"
+}

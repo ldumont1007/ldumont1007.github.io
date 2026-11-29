@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à Accra, au Ghana. Six saisons à Chelsea, avec une FA Cup gagnée en 2000.",
+  "C1 avec l'OM en 1993, puis avec l'AC Milan en 1994, où il marque en finale contre le Barça (4-0).",
+  "Champion du monde 98 malgré un rouge en finale, puis capitaine des Bleus. 116 sélections."
+ ],
+ "answer": {
+  "first": "Marcel",
+  "last": "Desailly",
+  "note": "Le premier à gagner la C1 deux années de suite avec deux clubs différents."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Marcel_Desailly",
+  "https://www.fff.fr/equipe-nationale/joueur/8585-desailly-marcel/fiche.html",
+  "https://www.uefa.com/uefachampionsleague/news/0222-0e9b66c641e2-13314d029f14-1000--morata-can-equal-desailly-sousa-and-eto-o"
+ ],
+ "caption": "3 indices, un roc des Bleus. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}
