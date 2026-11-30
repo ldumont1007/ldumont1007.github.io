@@ -1,0 +1,51 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "68-68",
+  "big_color": "gold",
+  "title": "Lens 1998 : champion de France à la différence de buts",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "SAISON 1997-98",
+   "big": "Metz.",
+   "body": "Le Metz de Joël Muller mène longtemps la D1. Mais le Lens de Daniel Leclercq gagne le duel direct 2-0 et passe devant.",
+   "size": 95
+  },
+  {
+   "tag": "9 MAI 1998 · DERNIÈRE JOURNÉE",
+   "big": "14e.",
+   "body": "Lamouchi ouvre le score pour Auxerre contre Lens. Au même moment, Rodriguez marque pour Metz contre Lyon. Metz est champion virtuel.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "LE RETOURNEMENT",
+   "big": "+25.",
+   "points": [
+    "Lens égalise à Auxerre",
+    "68 points pour Lens, 68 pour Metz",
+    "Différence de buts : +25 contre +20"
+   ],
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "LE SACRE",
+   "big": "1er titre.",
+   "body": "Le premier titre de champion de l'histoire du RC Lens, 92 ans après sa création. Metz finit 2e, son meilleur classement.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "Le titre le plus fou de l'histoire de la D1 ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/1997%E2%80%9398_French_Division_1",
+  "https://fflose.com/division-1-1998-le-fc-metz-devient-le-premier-club-presquchampion-de-france/"
+ ],
+ "caption": "68 points chacun, titre à la diff. Lens 98, tu t'en souviens ? 🟡🔴👇\n#rclens #fcmetz #ligue1 #histoiredufoot #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}

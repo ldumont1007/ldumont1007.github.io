@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à Lyon en 1976, il mesure 1,64 m. Champion de France en 2000 avec Monaco.",
+  "Capitaine de Monaco en finale de C1 2004 contre Porto, il sort blessé en début de match.",
+  "Il gagne la C1 2006 avec le Barça au Stade de France, puis la Coupe de France 2010 avec le PSG."
+ ],
+ "answer": {
+  "first": "Ludovic",
+  "last": "Giuly",
+  "note": "17 sélections et 3 buts avec les Bleus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ludovic_Giuly",
+  "https://www.fff.fr/equipe-nationale/joueur/8693-giuly-ludovic/fiche.html",
+  "https://www.planetfootball.com/nostalgia/a-tribute-to-ludovic-giuly-the-magic-elf-who-couldnt-help-but-make-an-impact"
+ ],
+ "caption": "3 indices, un lutin magique de la Ligue 1. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}

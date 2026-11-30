@@ -1,0 +1,49 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de l'Italie",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Maldini",
+    "Baggio",
+    "Buffon"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Pirlo",
+    "Totti",
+    "Del Piero"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Cannavaro",
+    "Nesta",
+    "Gattuso"
+   ]
+  }
+ ],
+ "trap": [
+  "Maldini",
+  "Baggio"
+ ],
+ "pick": [
+  "Buffon",
+  "Pirlo",
+  "Cannavaro"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Baggio · Totti · Nesta",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Italy_national_football_team",
+  "https://en.wikipedia.org/wiki/List_of_Italy_international_footballers"
+ ],
+ "caption": "12M pour 3 légendes de la Squadra Azzurra. Maldini ou Baggio ? Ton trio 👇\n#italie #squadraazzurra #maldini #pirlo #defifoot #football #foot #footballtiktok #pourtoi"
+}

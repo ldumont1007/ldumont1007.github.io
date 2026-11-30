@@ -1,0 +1,39 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · ANGERS 2-5 LENS",
+  "title": "Quintuplé de Sima : nouvelle star de la Ligue 1 ou one-shot ?",
+  "sub": "Ligue 1, 28 novembre 2026."
+ },
+ "candidates": [
+  {
+   "name": "Star",
+   "short": "Star",
+   "color": "teal",
+   "sub": "Il va tout casser",
+   "facts": [
+    "5 buts à Angers, dont 4 entre la 64e et la 81e minute.",
+    "Le premier quintuplé en Ligue 1 depuis 12 ans."
+   ]
+  },
+  {
+   "name": "One-shot",
+   "short": "One-shot",
+   "color": "red",
+   "sub": "Attendons de voir",
+   "facts": [
+    "Un match ne fait pas une saison.",
+    "Il doit confirmer face aux gros de Ligue 1."
+   ]
+  }
+ ],
+ "end_sub": "Star ou one-shot ? Un mot en commentaire.",
+ "end_note": "Et toi, tu le mets dans ton équipe-type de L1 ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.footmercato.net/a5882146225960691993-lens-lincroyable-quintuple-dabdallah-sima-contre-angers",
+  "https://www.franceinfo.fr/sports/foot/ligue-1/face-a-angers-le-lensois-abdallah-sima-devient-le-premier-joueur-a-inscrire-un-quintuple-en-ligue-1-depuis-douze-ans_8304984.html",
+  "https://www.eurosport.fr/football/ligue-1/2026-2027/ligue-1-un-incroyable-quintuple-dabdallah-sima-et-lens-renoue-avec-la-victoire-a-angers_sto23359711/story.shtml"
+ ],
+ "caption": "Sima, 5 buts à Angers : nouvelle star de la L1 ou one-shot ? 🔥👇\n#rclens #sima #ligue1 #debatfoot #football #foot #footballtiktok #pourtoi"
+}
