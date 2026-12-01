@@ -1,0 +1,52 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "4/4",
+  "big_color": "gold",
+  "title": "Le gardien qui a arrêté TOUS les penaltys d'une finale de C1",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "7 MAI 1986 · SÉVILLE",
+   "big": "Barça.",
+   "body": "Finale de Coupe des champions : le Barça de Terry Venables, en Espagne, face au Steaua Bucarest. Personne ne donne cher des Roumains.",
+   "size": 95
+  },
+  {
+   "tag": "120 MINUTES",
+   "big": "0-0.",
+   "body": "Le Steaua tient bon jusqu'au bout de la prolongation. Direction les tirs au but.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "LA SÉANCE",
+   "big": "Duckadam.",
+   "points": [
+    "Les deux premiers tireurs du Steaua ratent",
+    "Mais Helmuth Duckadam arrête les 4 tirs du Barça",
+    "Lăcătuș et Balint marquent : 2-0"
+   ],
+   "color": "red",
+   "size": 85
+  },
+  {
+   "tag": "LE SACRE",
+   "big": "1re fois.",
+   "body": "Le Steaua devient le premier club d'Europe de l'Est à gagner la Coupe des champions. Duckadam devient le « héros de Séville ».",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "La plus grande perf de gardien de l'histoire ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/news/00c5-0e6a0bc49898-3c69a840d79b-1000--1985-86-steaua-stun-barcelona",
+  "https://uefa.com/uefachampionsleague/news/021f-0e8fb376db2f-f8e3d6fb09ab-1000--legendary-moments-steaua-s-historic-triumph",
+  "https://www.fourfourtwo.com/features/what-happened-helmuth-duckadam-i-saved-four-penalties-win-european-cup-it-was-my-last-ever"
+ ],
+ "caption": "4 penaltys arrêtés sur 4 en finale de C1. Tu connaissais cette histoire ? 🧤🤯👇\n#steaua #barca #liguedeschampions #histoiredufoot #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}

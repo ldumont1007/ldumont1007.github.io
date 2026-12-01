@@ -1,0 +1,52 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT",
+  "title": "Le plus grand buteur français en club ?",
+  "sub": "Trois tueurs. Un seul trône."
+ },
+ "candidates": [
+  {
+   "name": "Papin",
+   "short": "PAPIN",
+   "color": "blue",
+   "sub": "OM · Milan",
+   "facts": [
+    "Meilleur buteur de D1 cinq saisons de suite (1988-1992).",
+    "Ballon d'Or 1991."
+   ]
+  },
+  {
+   "name": "Henry",
+   "short": "HENRY",
+   "color": "red",
+   "sub": "Arsenal · Barça",
+   "facts": [
+    "228 buts avec Arsenal, record du club.",
+    "175 buts en Premier League."
+   ]
+  },
+  {
+   "name": "Benzema",
+   "short": "BENZEMA",
+   "color": "gold",
+   "sub": "OL · Real Madrid",
+   "facts": [
+    "2e meilleur buteur de l'histoire du Real, derrière Ronaldo.",
+    "5 Ligues des champions, Ballon d'Or 2022."
+   ]
+  }
+ ],
+ "end_sub": "Papin, Henry ou Benzema ? Un seul nom en commentaire.",
+ "end_note": "Et Mbappé, il les a déjà dépassés ou pas ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.fff.fr/equipe-nationale/joueur/9654-papin-jean-pierre/fiche.html",
+  "https://sports.orange.fr/football/ligue-1/article/il-y-a-30-ans-papin-remportait-le-ballon-d-or-exclu-CNT000001HNnan.html",
+  "https://www.arsenal.com/news/news-archive/20141218/behind-the-numbers-henry-s-goals",
+  "https://www.arsenal.com/news/watch-all-175-thierry-henrys-league-goals",
+  "https://www.realmadrid.com/fr-FR/actualites/football/equipe-premiere/latest-news/benzema-est-desormais-le-second-meilleur-buteur-de-lhistoire-du-real-madrid",
+  "https://www.realmadrid.com/fr-FR/le-club/histoire/legendes-football/karim-benzema"
+ ],
+ "caption": "Papin, Henry ou Benzema : le plus grand buteur français en club ? ⚽👇\n#papin #henry #benzema #equipedefrance #debatfoot #football #foot #footballtiktok #pourtoi"
+}
