@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à La Réunion en 1987, formé au Havre puis à Nantes, il explose à Saint-Étienne.",
+  "Passé par Lille, il fait deux séjours à l'OM : 2013-2015 puis 2017-2023.",
+  "10 juin 2016, match d'ouverture de l'Euro : il crucifie la Roumanie à la 89e et pleure de joie."
+ ],
+ "answer": {
+  "first": "Dimitri",
+  "last": "Payet",
+  "note": "3 buts à l'Euro 2016, finaliste avec les Bleus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.fff.fr/equipe-nationale/joueur/8451-payet-dimitri/fiche.html",
+  "https://www.uefa.com/uefaeuro/history/news/025c-0f3f39a7164c-49598fb6878c-1000--euro-2016-spotlight-how-brilliant-was-france-s-dimitri-payet",
+  "https://www.uefa.com/uefaeuro/history/news/0253-0d81749e107a-b8910b3cfc0d-1000--payet-stunner-gives-euro-2016-hosts-france-opening-group-/"
+ ],
+ "caption": "3 indices, un pied gauche magique. Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}
