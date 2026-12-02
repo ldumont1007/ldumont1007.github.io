@@ -1,0 +1,27 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à Martigues en 1985, formé à Lorient, il finit meilleur buteur de Ligue 1 en 2009 avec 24 buts.",
+  "Après Toulouse, il joue 5 ans à l'OM puis part au Mexique, où il devient le meilleur buteur de l'histoire de son club.",
+  "Finale de l'Euro 2016, temps additionnel : sa frappe heurte le poteau. Le Portugal gagne en prolongation."
+ ],
+ "answer": {
+  "first": "André-Pierre",
+  "last": "Gignac",
+  "note": "Légende des Tigres : 5 titres de champion du Mexique."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.fff.fr/equipe-nationale/joueur/8569-gignac-andre-pierre/fiche.html",
+  "https://www.ligue1.com/Articles/LEGENDS/2020/03/25/striker-the-andre-pierre-gignac-story",
+  "https://en.wikipedia.org/wiki/Andr%C3%A9-Pierre_Gignac",
+  "https://www.fff.fr/article/3020-euro-2016-coiffes-au-poteau.html"
+ ],
+ "caption": "Un poteau qui hante encore les Bleus. Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}

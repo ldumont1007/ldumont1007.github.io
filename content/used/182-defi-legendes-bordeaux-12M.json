@@ -1,0 +1,21 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de Bordeaux",
+ "tiers": [
+  {"price": 6, "names": ["Zidane", "Giresse", "Tigana"]},
+  {"price": 4, "names": ["Lizarazu", "Dugarry", "Gourcuff"]},
+  {"price": 2, "names": ["Pauleta", "Chamakh", "Wiltord"]}
+ ],
+ "trap": ["Zidane", "Giresse"],
+ "pick": ["Tigana", "Lizarazu", "Chamakh"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Zidane · Gourcuff · Pauleta",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.90min.com/fr/posts/les-30-meilleurs-joueurs-de-l-histoire-des-girondins-de-bordeaux",
+  "https://www.bordeaux.fr/le-mag/zidane-giresse-lizarazu-un-plateau-de-legendes-pour-les-100-ans-du-stade-lescure"
+ ],
+ "caption": "12M pour 3 légendes de Bordeaux. Zidane ou Giresse ? Ton trio 👇\n#bordeaux #girondins #zidane #giresse #defifoot #football #foot #footballtiktok #pourtoi"
+}
