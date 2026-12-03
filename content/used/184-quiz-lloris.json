@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à Nice en 1986, formé à l'OGC Nice, il rejoint Lyon en 2008 et y gagne la Coupe de France 2012.",
+  "Il passe plus de 11 ans à Tottenham et dispute la campagne jusqu'à la finale de Ligue des champions 2019.",
+  "Capitaine des Bleus champions du monde 2018, il est le joueur le plus capé de l'histoire de l'équipe de France."
+ ],
+ "answer": {
+  "first": "Hugo",
+  "last": "Lloris",
+  "note": "145 sélections avec les Bleus, un record."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.fff.fr/equipe-nationale/joueur/9696-lloris-hugo/fiche.html",
+  "https://www.fff.fr/article/9254-lloris-tire-sa-reverence.html",
+  "https://www.tottenhamhotspur.com/the-club/history/legends/hugo-lloris"
+ ],
+ "caption": "Une légende des Bleus en 3 indices. Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}

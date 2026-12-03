@@ -1,0 +1,51 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes des Verts",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Platini",
+    "Rocheteau",
+    "Aubameyang"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Revelli",
+    "Larqué",
+    "Payet"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Ćurković",
+    "Piazza",
+    "Perrin"
+   ]
+  }
+ ],
+ "trap": [
+  "Platini",
+  "Aubameyang"
+ ],
+ "pick": [
+  "Rocheteau",
+  "Payet",
+  "Perrin"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Platini · Larqué · Piazza",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.90min.com/fr/posts/le-meilleur-xi-de-l-histoire-de-l-as-saint-etienne",
+  "https://www.wikiwand.com/fr/articles/Liste_des_joueurs_de_l'AS_Saint-%C3%89tienne",
+  "https://ligue1.com/en/articles/l1_article_769-dimitri-payet-building-a-legend-at-losc-and-asse",
+  "https://www.maxifoot.fr/football/article-17045.htm"
+ ],
+ "caption": "12M pour 3 légendes des Verts. Platini ou Rocheteau ? Ton trio 👇\n#asse #saintetienne #lesverts #platini #defifoot #football #foot #footballtiktok #pourtoi"
+}

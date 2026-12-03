@@ -1,0 +1,52 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "103e",
+  "big_color": "gold",
+  "title": "Le but en or qui a fait des Bleus les rois d'Europe",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "2 JUILLET 2000 · ROTTERDAM",
+   "big": "Italie.",
+   "body": "Finale de l'Euro. Deux ans après leur titre mondial, les Bleus de Zidane défient l'Italie.",
+   "size": 95
+  },
+  {
+   "tag": "55e MINUTE",
+   "big": "0-1.",
+   "body": "Delvecchio ouvre le score. L'Italie défend, le chrono tourne, la France est à quelques secondes de perdre.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "90e+4",
+   "big": "Wiltord.",
+   "body": "Entré en jeu, Sylvain Wiltord égalise dans le temps additionnel. 1-1, prolongation !",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "103e · BUT EN OR",
+   "big": "Trezeguet.",
+   "points": [
+    "Centre de Robert Pirès",
+    "Demi-volée du gauche de Trezeguet",
+    "But en or : le match s'arrête, 2-1"
+   ],
+   "color": "gold",
+   "size": 85
+  }
+ ],
+ "end_title": "La meilleure équipe de France de l'histoire ?",
+ "end_sub": "1re équipe à gagner l'Euro juste après le Mondial. Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://fr.uefa.com/uefaeuro/history/news/0253-0d7ca16db7c4-03dcb2d90c9b-1000--euro-2000-trezeguet-coule-l-italie/",
+  "https://www.uefa.com/uefaeuro/history/news/0253-0d8169e80114-dc6c2ff63958-1000--ten-great-euro-moments-trezeguet-s-golden-goal",
+  "https://www.fff.fr/article/2824-david-trezeguet-le-geste-parfait-.html"
+ ],
+ "caption": "Menés à la 90e, champions d'Europe à la 103e. Tu te souviens de ce but ? 🏆👇\n#euro2000 #trezeguet #wiltord #equipedefrance #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

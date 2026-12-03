@@ -1,0 +1,49 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT",
+  "title": "Le meilleur gardien de l'histoire du PSG ?",
+  "sub": "Trois époques. Un seul n°1."
+ },
+ "candidates": [
+  {
+   "name": "Lama",
+   "short": "LAMA",
+   "color": "blue",
+   "sub": "PSG · années 90",
+   "facts": [
+    "Champion de France 1994.",
+    "Vainqueur de la Coupe des coupes 1996."
+   ]
+  },
+  {
+   "name": "Sirigu",
+   "short": "SIRIGU",
+   "color": "teal",
+   "sub": "PSG · 2011-2017",
+   "facts": [
+    "Le gardien des débuts de l'ère QSI.",
+    "4 titres de champion de France."
+   ]
+  },
+  {
+   "name": "Donnarumma",
+   "short": "DONNARUMMA",
+   "color": "gold",
+   "sub": "PSG · 2021-2025",
+   "facts": [
+    "Ligue des champions 2025.",
+    "4 titres de champion de France."
+   ]
+  }
+ ],
+ "end_sub": "Lama, Sirigu ou Donnarumma ? Un seul nom en commentaire.",
+ "end_note": "Et toi, tu mets qui dans le top 3 ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.90min.com/fr/posts/top-7-des-meilleurs-gardiens-de-l-histoire-du-psg",
+  "https://ligue1.com/fr/articles/l1_article_44-historique-les-gardiens-du-psg",
+  "https://www.psg.fr/content/cp-gianluigi-donnarumma-rejoint-manchester-city"
+ ],
+ "caption": "Lama, Sirigu ou Donnarumma : le meilleur gardien de l'histoire du PSG ? 🧤👇\n#psg #paris #donnarumma #lama #sirigu #debatfoot #football #foot #footballtiktok #pourtoi"
+}
