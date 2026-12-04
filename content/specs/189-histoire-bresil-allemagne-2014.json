@@ -1,0 +1,53 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "1-7",
+  "big_color": "red",
+  "title": "Le soir où le Brésil a pris 7 buts chez lui",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "8 JUILLET 2014 · BELO HORIZONTE",
+   "big": "Demi-finale.",
+   "body": "Mondial à domicile. Sans Neymar ni Thiago Silva (suspendu), le Brésil affronte l'Allemagne.",
+   "size": 95
+  },
+  {
+   "tag": "11e MINUTE",
+   "big": "0-1.",
+   "body": "Thomas Müller ouvre le score sur corner. Le stade y croit encore. Le pire arrive.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "DE LA 23e À LA 29e",
+   "big": "4 buts.",
+   "points": [
+    "23e Klose : son 16e but en Mondial, record",
+    "24e et 26e : doublé de Toni Kroos",
+    "29e Khedira : déjà 0-5"
+   ],
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "COUP DE SIFFLET FINAL",
+   "big": "1-7.",
+   "body": "Doublé de Schürrle, Oscar sauve l'honneur à la 90e. Le plus gros écart de l'histoire en demi-finale de Coupe du monde.",
+   "color": "teal",
+   "size": 95
+  }
+ ],
+ "end_title": "Le match le plus fou de l'histoire du Mondial ?",
+ "end_sub": "5 jours plus tard, l'Allemagne est championne du monde. Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.uefa.com/european-qualifiers/news/0252-0d0418c40e31-19034f5e2ebb-1000--klose-breaks-record-for-seven-goal-germany",
+  "https://www.lalibre.be/sports/football/2014/07/08/lallemagne-humilie-le-bresil-dans-une-demi-finale-inoubliable-7-1-EDGLGOJPHNGWVBK4UEB4UTWHVM/",
+  "https://inside.fifa.com/fr/tournaments/mens/worldcup/2014brazil/news/l-allemagne-dans-l-histoire-klose-dans-les-annales-2861981",
+  "https://www.lalibre.be/sports/football/2014/07/13/lallemagne-est-championne-du-monde-1-0-DNUSHJGK4VHMTNPW2FFUO7QSKY/"
+ ],
+ "caption": "0-5 en 29 minutes, au Brésil, en demi de Mondial. Tu te souviens de ce soir ? 😱👇\n#bresil #allemagne #coupedumonde #klose #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

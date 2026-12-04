@@ -1,0 +1,52 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT",
+  "title": "Le meilleur défenseur de l'histoire du PSG ?",
+  "sub": "Trois Brésiliens. Un seul patron."
+ },
+ "candidates": [
+  {
+   "name": "Ricardo",
+   "short": "RICARDO",
+   "color": "blue",
+   "sub": "PSG · 1991-1995",
+   "facts": [
+    "Champion de France 1994.",
+    "Puis coach du PSG : Coupe de France 1998."
+   ]
+  },
+  {
+   "name": "Thiago Silva",
+   "short": "T. SILVA",
+   "color": "teal",
+   "sub": "PSG · 2012-2020",
+   "facts": [
+    "293 matchs capitaine, record du club.",
+    "7 titres de champion de France."
+   ]
+  },
+  {
+   "name": "Marquinhos",
+   "short": "MARQUINHOS",
+   "color": "gold",
+   "sub": "PSG · arrivé en 2013",
+   "facts": [
+    "Recordman de matchs de l'histoire du PSG.",
+    "Capitaine du sacre en Ligue des champions 2025."
+   ]
+  }
+ ],
+ "end_sub": "Ricardo, Thiago Silva ou Marquinhos ? Un seul nom en commentaire.",
+ "end_note": "Et toi, tu mets qui en charnière avec lui ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://en.psg.fr/teams/first-team/content/thiago-silva-a-heart-of-rouge-et-bleu-psg",
+  "https://www.ligue1.com/Articles/LEGENDS/2020/06/17/thiago-silva-s-psg-career-in-stats",
+  "https://en.psg.fr/teams/first-team/content/marquinhos-and-jean-marc-pilorget-435-matches-a-great-source-of-pride-a-psg-record-history-club-2023-2024",
+  "https://fr.soccerway.com/actualites/marquinhos-s-apprete-a-disputer-son-500e-match-avec-le-psg/GGnwwueK",
+  "https://www.beinsports.com/en-au/football/uefa-champions-league/articles/marquinhos-revels-in-psg-s-first-champions-league-2025-05-31",
+  "https://en.wikipedia.org/wiki/Ricardo_Gomes"
+ ],
+ "caption": "Ricardo, Thiago Silva ou Marquinhos : le vrai patron de la défense du PSG ? 🧱👇\n#psg #paris #marquinhos #thiagosilva #debatfoot #football #foot #footballtiktok #pourtoi"
+}

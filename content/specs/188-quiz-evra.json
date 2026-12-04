@@ -1,0 +1,27 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à Dakar en 1981, il signe son premier contrat pro en Italie, à Marsala, à seulement 17 ans.",
+  "Replacé latéral gauche à Nice, il atteint la finale de la Ligue des champions 2004 avec Monaco.",
+  "Arrivé à Manchester United en janvier 2006, il y gagne 5 Premier League et la Ligue des champions 2008."
+ ],
+ "answer": {
+  "first": "Patrice",
+  "last": "Evra",
+  "note": "81 sélections avec les Bleus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Patrice_Evra",
+  "https://www.fff.fr/equipe-nationale/joueur/8659-evra-patrice/fiche.html",
+  "https://www.asmonaco.com/en/news/patrice-evra-retires",
+  "https://www.manutd.com/en/news/detail/a-to-z-goal-of-the-day-series-e-is-for-evra"
+ ],
+ "caption": "Parti d'Italie à 17 ans, il a tout gagné. Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}

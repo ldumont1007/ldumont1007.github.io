@@ -1,0 +1,22 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes des Canaris",
+ "tiers": [
+  {"price": 6, "names": ["Desailly", "Deschamps", "Makélélé"]},
+  {"price": 4, "names": ["Halilhodžić", "Bossis", "Henri Michel"]},
+  {"price": 2, "names": ["Landreau", "Pedros", "Loko"]}
+ ],
+ "trap": ["Desailly", "Deschamps"],
+ "pick": ["Makélélé", "Bossis", "Pedros"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Deschamps · Halilhodžić · Landreau",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.ligue1.com/Articles/LEGENDS/2020/09/30/all-you-need-to-know-fc-nantes-deschamps-desailly",
+  "https://www.90min.com/fr/posts/le-xi-type-des-joueurs-formes-au-fc-nantes",
+  "https://en.wikipedia.org/wiki/List_of_FC_Nantes_players"
+ ],
+ "caption": "12M pour 3 légendes du FC Nantes. Desailly ou Deschamps ? Ton trio 👇\n#fcnantes #nantes #lescanaris #desailly #defifoot #football #foot #footballtiktok #pourtoi"
+}
