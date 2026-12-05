@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1979 dans les Yvelines, passé par Clairefontaine et le PSG, il part en Angleterre à seulement 17 ans.",
+  "Champion d'Angleterre en 1998, il signe au Real en 1999 et marque à l'aller et au retour de la demie de C1 contre le Bayern.",
+  "Meilleur buteur de Premier League 2009 avec Chelsea (19 buts), il a aussi joué à Arsenal, Liverpool et Manchester City."
+ ],
+ "answer": {
+  "first": "Nicolas",
+  "last": "Anelka",
+  "note": "69 sélections et 14 buts avec les Bleus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nicolas_Anelka",
+  "https://www.fff.fr/equipe-nationale/joueur/9782-anelka-nicolas/fiche.html",
+  "https://realmadrid.com/en-US/the-club/history/football-legends/nicolas-anelka"
+ ],
+ "caption": "Parti en Angleterre à 17 ans, buteur partout. Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #premierleague #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}

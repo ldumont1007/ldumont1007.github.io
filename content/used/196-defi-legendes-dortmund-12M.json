@@ -1,0 +1,50 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes du BVB",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Lewandowski",
+    "Reus",
+    "Haaland"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Hummels",
+    "Aubameyang",
+    "Dembélé"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Weidenfeller",
+    "Piszczek",
+    "Götze"
+   ]
+  }
+ ],
+ "trap": [
+  "Reus",
+  "Haaland"
+ ],
+ "pick": [
+  "Lewandowski",
+  "Dembélé",
+  "Götze"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Haaland · Aubameyang · Weidenfeller",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.bundesliga.com/en/bundesliga/news/borussia-dortmund-all-time-xi-jurgen-klopp-lewandowski-reus-hummels-piszczek-8043",
+  "https://en.wikipedia.org/wiki/List_of_Borussia_Dortmund_records_and_statistics",
+  "https://www.90min.com/borussia-dortmund-legends-best-players-all-time"
+ ],
+ "caption": "12M pour 3 légendes de Dortmund. Haaland ou Lewandowski ? Ton trio 👇\n#dortmund #bvb #haaland #dembele #defifoot #football #foot #footballtiktok #pourtoi"
+}

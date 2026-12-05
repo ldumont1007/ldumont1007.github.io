@@ -1,0 +1,53 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "4-0",
+  "big_color": "teal",
+  "title": "Le soir où La Corogne a renversé le champion d'Europe",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "23 MARS 2004 · SAN SIRO",
+   "big": "4-1.",
+   "body": "Quart aller de C1. La Corogne ouvre le score, puis Kaká (x2), Shevchenko et Pirlo font craquer les Espagnols.",
+   "size": 95
+  },
+  {
+   "tag": "AVANT LE RETOUR",
+   "big": "Impossible ?",
+   "body": "Milan est champion d'Europe en titre. Personne n'a encore remonté 3 buts d'écart en Ligue des champions.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "7 AVRIL 2004 · RIAZOR",
+   "big": "3-0 à la pause.",
+   "points": [
+    "5e Pandiani",
+    "35e Valerón, de la tête",
+    "44e Luque"
+   ],
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "76e MINUTE",
+   "big": "4-0.",
+   "body": "Fran marque le 4e. La Corogne se qualifie 5-4 au cumulé et file en demi-finale.",
+   "color": "teal",
+   "size": 95
+  }
+ ],
+ "end_title": "Plus fou que Barça-PSG 2017 ?",
+ "end_sub": "La Corogne ou le Barça : la remontada la plus folle ? Réponds en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/news/01ff-0e7e5f778cb0-e96c6ae96575-1000--2003-04-rc-deportivo-la-coruna-4-0-ac-milan-report",
+  "https://fr.uefa.com/uefachampionsleague/news/019c-0e6ad4d0925b-dd9022a0bfcb-1000--le-champion-au-tapis/",
+  "https://www.uefa.com/uefachampionsleague/news/019b-0e6ad128d3b9-cdbcf01012b8-1000--kaka-magic-illuminates-milan",
+  "https://worldfootball.net/report/champions-league-2003-2004-viertelfinale-deportivo-la-coruna-ac-milan"
+ ],
+ "caption": "Mené 4-1, La Corogne a fait tomber le champion d'Europe. Tu connaissais ? 😱👇\n#deportivo #milan #remontada #liguedeschampions #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}
