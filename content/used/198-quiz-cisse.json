@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1981 à Arles, il a aussi joué en Grèce, en Italie, en Russie et même à La Réunion.",
+  "Meilleur buteur de Ligue 1 en 2002 et en 2004 avec Auxerre, avant de partir en Angleterre.",
+  "En 2005 à Istanbul, il marque son tir au but en finale de C1 contre Milan avec Liverpool."
+ ],
+ "answer": {
+  "first": "Djibril",
+  "last": "Cissé",
+  "note": "41 sélections et 9 buts avec les Bleus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Djibril_Ciss%C3%A9",
+  "https://www.fff.fr/equipe-nationale/joueur/8441-cisse-djibril/fiche.html",
+  "https://www.lfchistory.net/Players/Player/Profile/898"
+ ],
+ "caption": "Double meilleur buteur de L1, héros d'Istanbul. Tu le trouves ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #nostalgiefoot #auxerre #football #foot #footballtiktok #pourtoi"
+}

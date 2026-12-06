@@ -1,0 +1,50 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes anglaises",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Gerrard",
+    "Rooney",
+    "Kane"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Beckham",
+    "Lampard",
+    "Shearer"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Terry",
+    "Seaman",
+    "Bellingham"
+   ]
+  }
+ ],
+ "trap": [
+  "Gerrard",
+  "Kane"
+ ],
+ "pick": [
+  "Rooney",
+  "Beckham",
+  "Bellingham"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Kane · Lampard · Terry",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/England_national_football_team_records",
+  "https://www.englandfootball.com/articles/2022/Aug/22/england-mens-senior-all-time-record-appearances-international-caps",
+  "https://www.sportsmole.co.uk/football/england/feature/harry-kanes-extraordinary-england-career-in-numbers_608238.html"
+ ],
+ "caption": "12M pour 3 légendes anglaises. Beckham ou Gerrard ? Ton trio 👇\n#angleterre #beckham #gerrard #kane #defifoot #football #foot #footballtiktok #pourtoi"
+}

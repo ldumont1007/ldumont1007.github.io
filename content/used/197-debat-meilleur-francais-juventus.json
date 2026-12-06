@@ -1,0 +1,51 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT",
+  "title": "Le meilleur Français de l'histoire de la Juventus ?",
+  "sub": "Trois légendes. Une seule couronne."
+ },
+ "candidates": [
+  {
+   "name": "Platini",
+   "short": "PLATINI",
+   "color": "gold",
+   "sub": "Juve · 1982-1987",
+   "facts": [
+    "3 Ballons d'Or d'affilée (1983-85).",
+    "C1 1985 et 2 Scudetti."
+   ]
+  },
+  {
+   "name": "Zidane",
+   "short": "ZIDANE",
+   "color": "violet",
+   "sub": "Juve · 1996-2001",
+   "facts": [
+    "Ballon d'Or 1998 en bianconero.",
+    "2 Scudetti, 212 matchs."
+   ]
+  },
+  {
+   "name": "Trezeguet",
+   "short": "TREZEGUET",
+   "color": "teal",
+   "sub": "Juve · 2000-2010",
+   "facts": [
+    "171 buts : record pour un étranger.",
+    "Resté avec la Juve en Serie B en 2006."
+   ]
+  }
+ ],
+ "end_sub": "Platini, Zidane ou Trezeguet ? Un seul nom en commentaire.",
+ "end_note": "Et Pogba, il mérite sa place dans le débat ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.goal.com/fr/listes/hall-of-fame-michel-platini-le-roi-qui-a-mene-la-france-au-sommet/blt38ee7a3f13e17ba1",
+  "https://fr.uefa.com/uefachampionsleague/news/0253-0d7f6cb83f44-93a4ada401c9-1000--la-vieille-dame-et-ses-amants-francais/",
+  "https://halloffame.juventus.com/en/hall-of-fame/zinedine-zidane",
+  "https://www.juventus.com/en/news/articles/happy-birthday-trezeguet",
+  "https://en.wikipedia.org/wiki/David_Trezeguet"
+ ],
+ "caption": "Platini, Zidane ou Trezeguet : le plus grand Français de la Juve ? 🦓👇\n#juventus #platini #zidane #trezeguet #debatfoot #football #foot #footballtiktok #pourtoi"
+}

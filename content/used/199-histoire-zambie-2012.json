@@ -1,0 +1,52 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "19 ANS",
+  "big_color": "gold",
+  "title": "La Zambie est revenue gagner là où elle avait tout perdu",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "AVRIL 1993 · GABON",
+   "big": "Le drame.",
+   "body": "L'avion de l'équipe nationale s'abîme en mer après une escale à Libreville. 30 morts, dont 18 joueurs.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "CAN 2012",
+   "big": "Outsider total.",
+   "body": "Coachée par le Français Hervé Renard, la Zambie sort le Ghana en demie. Finale prévue... à Libreville.",
+   "size": 95
+  },
+  {
+   "tag": "12 FÉVRIER 2012 · LIBREVILLE",
+   "big": "0-0.",
+   "points": [
+    "Face à la Côte d'Ivoire de Drogba",
+    "Drogba rate un penalty dans le match",
+    "120 minutes sans but"
+   ],
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "TIRS AU BUT",
+   "big": "8-7.",
+   "body": "Kolo Touré puis Gervinho ratent. Le défenseur Stoppila Sunzu marque : 1re CAN de l'histoire de la Zambie.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "La plus belle histoire de l'histoire de la CAN ?",
+ "end_sub": "Oui ou non ? Réponds en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.planetfootball.com/nostalgia/zambia-afcon-africa-cup-of-nations-2012-winners-tragedy-mweene-katongo",
+  "https://www.aljazeera.com/news/2012/2/12/a-fairytale-ending-for-champions-zambia",
+  "https://theanalyst.com/eu/2022/01/copper-bottomed-heroes-the-story-of-zambia-2012/"
+ ],
+ "caption": "19 ans après le drame, la Zambie gagne la CAN au même endroit 😢👇\n#zambie #can #herverenard #drogba #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}
