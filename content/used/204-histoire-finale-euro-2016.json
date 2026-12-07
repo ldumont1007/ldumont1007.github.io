@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "10/07/2016",
+  "big_color": "red",
+  "title": "Le soir où le Portugal a fait taire le Stade de France",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "FINALE DE L'EURO 2016",
+   "big": "Favoris.",
+   "body": "Les Bleus de Griezmann jouent la finale à domicile, au Stade de France, face au Portugal de Cristiano Ronaldo.",
+   "size": 95
+  },
+  {
+   "tag": "25e MINUTE",
+   "big": "Ronaldo sort.",
+   "body": "Touché au genou après un choc avec Payet dès la 9e minute, il quitte le terrain sur civière, en larmes.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "90e+2",
+   "big": "Le poteau.",
+   "body": "Gignac efface Pepe, frappe... et trouve l'intérieur du poteau. Le ballon ressort. Prolongation.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "109e MINUTE",
+   "big": "Éder.",
+   "body": "Une frappe à 25 mètres. 1-0. Le Portugal gagne le premier grand titre de son histoire.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "La finale la plus cruelle des Bleus ?",
+ "end_sub": "Oui ou non ? Réponds en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://fr.uefa.com/uefaeuro/history/news/0253-0d81c395c8fb-678d560d389d-1000--euro-2016-le-portugal-prolonge-le-plaisir/",
+  "https://www.espn.com/soccer/report/_/id/438154",
+  "https://www.thescore.com/eurc/news/1057875",
+  "https://www.uefa.com/uefaeuro/history/news/0253-0d81c549848c-3be8b5093b7b-1000--france-win-hearts-but-lose-final"
+ ],
+ "caption": "Euro 2016 : Ronaldo sort, Gignac touche le poteau, Éder crucifie les Bleus 💔👇\n#euro2016 #equipedefrance #gignac #ronaldo #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

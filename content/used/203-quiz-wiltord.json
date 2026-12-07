@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1974 en Seine-Saint-Denis, il a débuté à Rennes et fini sa carrière à Nantes en 2012.",
+  "Champion de France et meilleur buteur de D1 (22 buts) avec Bordeaux en 1999, puis transfert record pour Arsenal.",
+  "En finale de l'Euro 2000, il égalise contre l'Italie dans les arrêts de jeu. Trezeguet fait le reste."
+ ],
+ "answer": {
+  "first": "Sylvain",
+  "last": "Wiltord",
+  "note": "92 sélections et 26 buts avec les Bleus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sylvain_Wiltord",
+  "https://www.fff.fr/equipe-nationale/joueur/8611-wiltord-sylvain/fiche.html",
+  "https://www.uefa.com/uefachampionsleague/news/025a-0eaaa866c98d-078374a3e55b-1000--lyon-bring-wiltord-home"
+ ],
+ "caption": "Champion avec Bordeaux, Arsenal et Lyon. Tu le trouves ? 🧠👇\n#quizfoot #devinelejoueur #nostalgiefoot #equipedefrance #bordeaux #football #foot #footballtiktok #pourtoi"
+}

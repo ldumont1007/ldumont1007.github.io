@@ -1,0 +1,52 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT",
+  "title": "Le meilleur Français de l'histoire du Barça ?",
+  "sub": "Une légende, un pilier, un recordman."
+ },
+ "candidates": [
+  {
+   "name": "Henry",
+   "short": "HENRY",
+   "color": "gold",
+   "sub": "Barça · 2007-2010",
+   "facts": [
+    "Sextuplé 2009 avec Messi et Eto'o.",
+    "49 buts en 121 matchs."
+   ]
+  },
+  {
+   "name": "Abidal",
+   "short": "ABIDAL",
+   "color": "violet",
+   "sub": "Barça · 2007-2013",
+   "facts": [
+    "2 Ligues des champions (2009, 2011).",
+    "4 Ligas en 6 saisons."
+   ]
+  },
+  {
+   "name": "Koundé",
+   "short": "KOUNDÉ",
+   "color": "teal",
+   "sub": "Barça · depuis 2022",
+   "facts": [
+    "Le Français le plus capé de l'histoire du club.",
+    "But de la victoire en finale de Coupe du Roi 2025 contre le Real."
+   ]
+  }
+ ],
+ "end_sub": "Henry, Abidal ou Koundé ? Un seul nom en commentaire.",
+ "end_note": "Et Dembélé, il mérite sa place dans le débat ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thierry_Henry",
+  "https://players.fcbarcelona.com/en/player/3-abidal-eric-sylvain-bilal-abidal",
+  "https://www.90min.com/fr/posts/les-5-meilleurs-francais-de-l-histoire-du-fc-barcelone",
+  "https://www.fcbarcelona.com/en/football/first-team/news/4576643/kounde-overtakes-abidal-to-become-the-frenchman-with-the-most-appearances-for-fc-barcelona",
+  "https://m.maxifoot.fr/barca/kounde-depasse-abidal-foot-465408.htm",
+  "https://www.aljazeera.com/sports/2025/4/27/barcelona-edge-real-madrid-in-extra-time-to-win-copa-del-rey"
+ ],
+ "caption": "Henry, Abidal ou Koundé : le plus grand Français du Barça ? 🔵🔴👇\n#barca #fcbarcelone #henry #kounde #abidal #debatfoot #football #foot #footballtiktok #pourtoi"
+}

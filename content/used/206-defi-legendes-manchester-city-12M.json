@@ -1,0 +1,50 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de City",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Agüero",
+    "De Bruyne",
+    "Haaland"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "David Silva",
+    "Kompany",
+    "Rodri"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Yaya Touré",
+    "Foden",
+    "Ederson"
+   ]
+  }
+ ],
+ "trap": [
+  "Agüero",
+  "De Bruyne"
+ ],
+ "pick": [
+  "Haaland",
+  "David Silva",
+  "Yaya Touré"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "De Bruyne · Kompany · Foden",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://wikipedia.com/wiki/List_of_Manchester_City_F.C._players",
+  "https://www.goal.com/en/news/manchester-city-all-time-top-goal-scorers-sergio-aguero/blt240b09520a843803",
+  "https://www.si.com/soccer/25-best-man-city-players-all-time-ranked"
+ ],
+ "caption": "12M pour 3 légendes de City. Agüero ou De Bruyne ? Ton trio 👇\n#mancity #manchestercity #aguero #debruyne #haaland #defifoot #football #foot #footballtiktok #pourtoi"
+}
