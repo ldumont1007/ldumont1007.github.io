@@ -1,0 +1,50 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes allemandes",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Beckenbauer",
+    "Gerd Müller",
+    "Matthäus"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Klose",
+    "Lahm",
+    "Neuer"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Schweinsteiger",
+    "Kroos",
+    "Ballack"
+   ]
+  }
+ ],
+ "trap": [
+  "Gerd Müller",
+  "Matthäus"
+ ],
+ "pick": [
+  "Beckenbauer",
+  "Klose",
+  "Schweinsteiger"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Matthäus · Lahm · Kroos",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_Germany_international_footballers",
+  "https://www.si.com/soccer/best-german-soccer-players-all-time-ranking-top-10",
+  "https://www.goal.com/en/lists/ultimate-germany-dream-team-muller-and-beckenbauer-in-neuer-out/blt45dc5965a5af28eb"
+ ],
+ "caption": "12M pour 3 légendes allemandes. Beckenbauer ou Gerd Müller ? Ton trio 👇\n#allemagne #mannschaft #beckenbauer #klose #kroos #defifoot #football #foot #footballtiktok #pourtoi"
+}

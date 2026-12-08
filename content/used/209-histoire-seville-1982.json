@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "08/07/1982",
+  "big_color": "red",
+  "title": "La nuit de Séville : le match qui a brisé les Bleus",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "DEMI-FINALE DU MONDIAL",
+   "big": "1-1.",
+   "body": "France-RFA à Séville. Littbarski ouvre le score, Platini égalise sur penalty. Une place en finale en jeu.",
+   "size": 95
+  },
+  {
+   "tag": "57e MINUTE",
+   "big": "Battiston.",
+   "body": "Lancé par Platini, il est percuté de plein fouet par le gardien Schumacher. Il sort inconscient. Aucune faute sifflée.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "PROLONGATION",
+   "big": "3-1... 3-3.",
+   "body": "Trésor puis Giresse : les Bleus mènent de deux buts. Rummenigge et Fischer égalisent en 7 minutes.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "TIRS AU BUT",
+   "big": "5-4.",
+   "body": "Six et Bossis manquent, la RFA va en finale. C'est la toute première séance de tirs au but de l'histoire de la Coupe du monde.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "La défaite la plus cruelle de l'histoire des Bleus ?",
+ "end_sub": "Oui ou non ? Réponds en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.fff.fr/article/8347-1982-dans-la-legende.html",
+  "https://africa.espn.com/football/match/_/gameId/197920/francia-germany-fr",
+  "https://www.foxnews.com/sports/on-this-day-west-germany-beats-france-in-1st-penalty-shootout-to-reach-1982-world-cup-final",
+  "https://www.thequint.com/amp/story/sports/world-cup-flashback-tragedy-of-seville-1982"
+ ],
+ "caption": "Séville 1982 : 3-1 en prolongation... et les Bleus perdent quand même 💔👇\n#seville82 #equipedefrance #platini #nostalgiefoot #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

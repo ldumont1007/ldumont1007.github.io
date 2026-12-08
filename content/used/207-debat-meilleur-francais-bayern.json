@@ -1,0 +1,51 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT",
+  "title": "Le meilleur Français de l'histoire du Bayern ?",
+  "sub": "Trois légendes, un seul trône."
+ },
+ "candidates": [
+  {
+   "name": "Ribéry",
+   "short": "RIBÉRY",
+   "color": "gold",
+   "sub": "Bayern · 2007-2019",
+   "facts": [
+    "9 titres de champion d'Allemagne.",
+    "Ligue des champions 2013 et meilleur joueur UEFA de la saison."
+   ]
+  },
+  {
+   "name": "Lizarazu",
+   "short": "LIZARAZU",
+   "color": "violet",
+   "sub": "Bayern · 1997-2006",
+   "facts": [
+    "Ligue des champions 2001.",
+    "6 titres de champion et 5 Coupes d'Allemagne."
+   ]
+  },
+  {
+   "name": "Coman",
+   "short": "COMAN",
+   "color": "teal",
+   "sub": "Bayern · 2015-2025",
+   "facts": [
+    "But du titre en finale de C1 2020... contre le PSG.",
+    "9 titres de champion d'Allemagne."
+   ]
+  }
+ ],
+ "end_sub": "Ribéry, Lizarazu ou Coman ? Un seul nom en commentaire.",
+ "end_note": "Et Sagnol ou Pavard, ils méritent leur place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.bundesliga.com/fr/bundesliga/actus/meilleurs-joueurs-francais-histoire-bundesliga-lizarazu-coman-ribery-ismael-pavard-micoud-hernandez-23050",
+  "https://www.bundesliga.com/en/bundesliga/news/9-titles-franck-ribery-becomes-all-time-record-champion-bayern-munich-4615",
+  "https://www.bundesliga.com/en/bundesliga/news/kingsley-coman-legacy-bayern-munich-al-nassr-champions-league-33531",
+  "https://fcbayern.com/en/news/2025/08/kingsley-coman-joins-al-nassr",
+  "https://fcbayern.com/en/news/2020/05/bayerns-ucl-win-2001"
+ ],
+ "caption": "Ribéry, Lizarazu ou Coman : le plus grand Français du Bayern ? 🔴⚪👇\n#bayern #bayernmunich #ribery #coman #lizarazu #debatfoot #football #foot #footballtiktok #pourtoi"
+}

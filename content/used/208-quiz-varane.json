@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1993 à Lille, formé à Lens, il débute en Ligue 1 à 17 ans.",
+  "Recruté à 18 ans par le Real Madrid, il y gagne 4 Ligues des champions entre 2014 et 2018.",
+  "Champion du monde 2018, il ouvre le score de la tête en quart de finale contre l'Uruguay."
+ ],
+ "answer": {
+  "first": "Raphaël",
+  "last": "Varane",
+  "note": "93 sélections et 5 buts avec les Bleus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.fff.fr/equipe-nationale/joueur/8493-varane-raphael/fiche.html",
+  "https://en.wikipedia.org/wiki/Rapha%C3%ABl_Varane",
+  "https://global.espn.com/football/story/_/id/41431362/ex-real-madrid-man-united-defender-raphael-varane-retires"
+ ],
+ "caption": "Lens, Madrid, champion du monde. Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #realmadrid #rclens #football #foot #footballtiktok #pourtoi"
+}
