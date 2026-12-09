@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1967 dans le Var, il débute en pro à Toulon en 1985.",
+  "Champion de France 1994 avec le PSG, il part ensuite en Angleterre, à Newcastle, en 1995.",
+  "En 1999, avec Tottenham, il est élu meilleur joueur d'Angleterre par les joueurs (PFA) et par les journalistes."
+ ],
+ "answer": {
+  "first": "David",
+  "last": "Ginola",
+  "note": "17 sélections et 3 buts avec les Bleus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/David_Ginola",
+  "https://www.tottenhamhotspur.com/the-club/history/hall-of-fame/david-ginola",
+  "https://www.fff.fr/equipe-nationale/joueur/8728-ginola-david/fiche.html"
+ ],
+ "caption": "Paris, Newcastle, Tottenham… Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #psg #premierleague #nostalgiefoot #football #foot #footballtiktok #pourtoi"
+}

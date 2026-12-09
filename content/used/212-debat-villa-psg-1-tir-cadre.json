@@ -1,0 +1,39 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · LIGUE DES CHAMPIONS",
+  "title": "Aston Villa 1-1 PSG, le 8 décembre : inquiétant ou pas ?",
+  "sub": "1 seul tir cadré pour Paris. À la 88e."
+ },
+ "candidates": [
+  {
+   "name": "Inquiétant",
+   "short": "INQUIÉTANT",
+   "color": "red",
+   "sub": "Le camp des pessimistes",
+   "facts": [
+    "63 % de possession… et un seul tir cadré de tout le match.",
+    "Villa a cadré 7 tirs. Goretzka a ouvert le score à la 35e."
+   ]
+  },
+  {
+   "name": "Pas grave",
+   "short": "PAS GRAVE",
+   "color": "teal",
+   "sub": "Le camp des optimistes",
+   "facts": [
+    "Pacho égalise de la tête à la 88e, sur un centre de Vitinha.",
+    "Un point arraché à Villa Park, chez Unai Emery."
+   ]
+  }
+ ],
+ "end_sub": "Inquiétant ou pas grave ? Un mot en commentaire.",
+ "end_note": "Et toi, tu changes quoi dans le onze ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.espn.com/soccer/match/_/gameId/401915286",
+  "https://www.avfc.co.uk/news/2026/december/08/report-aston-villa-paris-saint-germain",
+  "https://theanalyst.com/articles/aston-villa-vs-psg-stats-champions-league-12-2026"
+ ],
+ "caption": "Villa-PSG le 8/12 : 1 seul tir cadré pour Paris. Inquiétant ou pas ? 🔴🔵👇\n#psg #astonvilla #liguedeschampions #pacho #debatfoot #football #foot #footballtiktok #pourtoi"
+}

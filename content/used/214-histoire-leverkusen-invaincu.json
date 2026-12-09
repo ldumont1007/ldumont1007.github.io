@@ -1,0 +1,50 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "51 matchs.",
+  "big_color": "gold",
+  "title": "Le Leverkusen de Xabi Alonso : la saison qui ne devait jamais finir",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "BUNDESLIGA 2023-24",
+   "big": "0 défaite.",
+   "body": "28 victoires, 6 nuls, 90 points. Leverkusen devient la première équipe invaincue sur une saison de Bundesliga.",
+   "size": 95
+  },
+  {
+   "tag": "UN PREMIER TITRE",
+   "big": "120 ans.",
+   "body": "Premier titre de champion d'Allemagne de l'histoire du club. Et 15 buts marqués après la 90e cette saison-là.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "22 MAI 2024 · DUBLIN",
+   "big": "0-3.",
+   "body": "Finale de Ligue Europa contre l'Atalanta. Triplé de Lookman. La série s'arrête à 51 matchs sans défaite.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "25 MAI 2024 · BERLIN",
+   "big": "1-0.",
+   "body": "Trois jours plus tard, à 10 contre 11, Xhaka offre la Coupe d'Allemagne face à Kaiserslautern. Le doublé.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "La saison la plus folle du siècle ?",
+ "end_sub": "Oui ou non ? Réponds en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.bundesliga.com/en/bundesliga/news/xabi-alonsos-bayer-leverkusens-become-first-bundesliga-team-to-go-unbeaten-throughout-a-season-26289",
+  "https://www.aljazeera.com/sports/2024/5/19/the-statistics-behind-leverkusens-historic-unbeaten-bundesliga-title-win",
+  "https://www.bundesliga.com/en/bundesliga/news/atalana-bayer-leverkusen-live-europa-league-final-preview-blog-report-alonso-27382",
+  "https://www.espn.com/soccer/report/_/gameId/701602",
+  "https://www.thescore.com/news/2918047"
+ ],
+ "caption": "51 matchs sans perdre… et une seule défaite qui fait mal 😳👇\n#leverkusen #xabialonso #bundesliga #invincibles #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}
