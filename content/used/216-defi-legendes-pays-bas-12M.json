@@ -1,0 +1,49 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes Oranje",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Cruyff",
+    "Van Basten",
+    "Gullit"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Bergkamp",
+    "Rijkaard",
+    "Robben"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Van Persie",
+    "Van Dijk",
+    "Seedorf"
+   ]
+  }
+ ],
+ "trap": [
+  "Van Basten",
+  "Gullit"
+ ],
+ "pick": [
+  "Cruyff",
+  "Bergkamp",
+  "Van Persie"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Gullit · Robben · Van Dijk",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.fourfourtwo.com/features/ranked-the-10-best-dutch-players-ever",
+  "https://www.goal.com/en/lists/ultimate-netherlands-dream-team-cruyff-van-basten/bltc22f1389e9f7c542"
+ ],
+ "caption": "12M pour 3 légendes des Pays-Bas. Cruyff ou Van Basten ? Ton trio 👇\n#paysbas #oranje #cruyff #vanbasten #bergkamp #defifoot #football #foot #footballtiktok #pourtoi"
+}

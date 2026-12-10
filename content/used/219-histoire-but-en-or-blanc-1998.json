@@ -1,0 +1,48 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "114e.",
+  "big_color": "gold",
+  "title": "Le jour où un défenseur a qualifié les Bleus par mort subite",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "28 JUIN 1998 · LENS",
+   "big": "0-0.",
+   "body": "8e de finale du Mondial. Sans Zidane, suspendu. Le Paraguay de Chilavert ferme tout pendant 90 minutes.",
+   "size": 95
+  },
+  {
+   "tag": "LA RÈGLE",
+   "big": "But en or.",
+   "body": "En prolongation, le premier but arrête le match. Celui qui encaisse rentre à la maison. Tout de suite.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "114E MINUTE",
+   "big": "1-0.",
+   "body": "Centre de Pirès, remise de la tête de Trezeguet, reprise de Laurent Blanc. Le défenseur central libère Lens.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "UNE PREMIÈRE",
+   "big": "Historique.",
+   "body": "Premier but en or de l'histoire de la Coupe du monde. Deux semaines plus tard, la France est championne du monde.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "Le but le plus important de 98 ?",
+ "end_sub": "Oui ou non ? Réponds en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.fff.fr/selection/matchs/1029-france-paraguay.html",
+  "https://www.thescore.com/news/528437",
+  "https://www.fox.com/watch/clip/fmc-50wgxwheld3ctukw/laurent-blanc-scores-first-ever-world-cup-golden-goal-for-france-in-1998"
+ ],
+ "caption": "Il restait 6 minutes avant les tirs au but… et Blanc a tout changé 😳👇\n#equipedefrance #laurentblanc #coupedumonde #france98 #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

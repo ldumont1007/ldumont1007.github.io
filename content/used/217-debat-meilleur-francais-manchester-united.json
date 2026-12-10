@@ -1,0 +1,51 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · MANCHESTER UNITED",
+  "title": "Le meilleur Français de l'histoire de Man United ?",
+  "sub": "3 candidats. Un seul roi d'Old Trafford."
+ },
+ "candidates": [
+  {
+   "name": "Éric Cantona",
+   "short": "CANTONA",
+   "color": "red",
+   "sub": "Le King · 1992-1997",
+   "facts": [
+    "Arrivé de Leeds en 1992 : United est champion dès sa 1re saison, après 26 ans d'attente.",
+    "4 titres de champion en 5 saisons à Old Trafford."
+   ]
+  },
+  {
+   "name": "Patrice Evra",
+   "short": "EVRA",
+   "color": "gold",
+   "sub": "Le capitaine · 2006-2014",
+   "facts": [
+    "5 titres de Premier League et la Ligue des champions 2008.",
+    "273 matchs de Premier League avec United."
+   ]
+  },
+  {
+   "name": "Paul Pogba",
+   "short": "POGBA",
+   "color": "violet",
+   "sub": "Le retour · 2016-2022",
+   "facts": [
+    "Revenu en 2016 pour un transfert record mondial.",
+    "Buteur en finale de Ligue Europa 2017 contre l'Ajax (2-0)."
+   ]
+  }
+ ],
+ "end_sub": "Cantona, Evra ou Pogba ? Un nom en commentaire.",
+ "end_note": "Et si t'en vois un 4e, balance-le.",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://premierleague.com/hall-of-fame/inductees/eric-cantona",
+  "https://www.premierleague.com/en/events/hall-of-fame/nominees/patrice-evra",
+  "https://www.manutd.com/en/news/detail/a-to-z-goal-of-the-day-series-e-is-for-evra",
+  "https://www.uefa.com/uefaeuropaleague/news/0250-0c5117a4c425-9136199d2703-1000--manchester-united-beat-ajax-to-claim-europa-league-title",
+  "https://www.thedailystar.net/manchester-united/paul-pogba-ease-burden-world-record-price-tag-1410679"
+ ],
+ "caption": "Cantona, Evra ou Pogba : le vrai roi français de Man United ? 👑👇\n#manchesterunited #cantona #evra #pogba #premierleague #debatfoot #football #foot #footballtiktok #pourtoi"
+}

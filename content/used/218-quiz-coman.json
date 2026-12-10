@@ -1,0 +1,27 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Champion 11 saisons de suite, en France, en Italie et en Allemagne. Leverkusen stoppe la série en 2024.",
+  "Né à Paris en 1996, il devient en 2013, à 16 ans, le plus jeune joueur de l'histoire de son club formateur.",
+  "Le 23 août 2020, il marque de la tête le seul but de la finale de C1… contre ce même club formateur."
+ ],
+ "answer": {
+  "first": "Kingsley",
+  "last": "Coman",
+  "note": "PSG, Juventus, Bayern, puis Al-Nassr depuis 2025."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kingsley_Coman",
+  "https://www.bundesliga.com/en/bundesliga/news/kingsley-coman-from-psg-youth-player-to-beating-them-in-champions-league-final-12587",
+  "https://www.pulsesports.co.ke/story/bonifaces-leverkusen-end-kingsley-comans-11-year-league-title-streak-2024041420345635625",
+  "https://www.beinsports.com/en-us/soccer/bundesliga/articles-video/the-kane-curse-coman-lost-his-first-league-title-in-12-years-2024-04-15"
+ ],
+ "caption": "Champion partout où il passe… Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #liguedeschampions #bundesliga #equipedefrance #football #foot #footballtiktok #pourtoi"
+}
