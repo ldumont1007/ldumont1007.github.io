@@ -1,0 +1,21 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes belges",
+ "tiers": [
+  {"price": 6, "names": ["Hazard", "De Bruyne", "Van Himst"]},
+  {"price": 4, "names": ["Scifo", "Ceulemans", "Kompany"]},
+  {"price": 2, "names": ["Courtois", "Lukaku", "Pfaff"]}
+ ],
+ "trap": ["Hazard", "De Bruyne"],
+ "pick": ["Van Himst", "Scifo", "Courtois"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Hazard · Kompany · Lukaku",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.fourfourtwo.com/features/the-best-belgian-players-ever",
+  "https://www.si.com/soccer/20-best-belgian-soccer-players-all-time-ranked"
+ ],
+ "caption": "12M pour 3 légendes belges. Hazard ou De Bruyne ? Ton trio 👇\n#belgique #diablesrouges #hazard #debruyne #courtois #defifoot #football #foot #footballtiktok #pourtoi"
+}

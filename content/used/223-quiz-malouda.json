@@ -1,0 +1,25 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à Cayenne en 1980, il débute pro à 16 ans en Ligue 2 à Châteauroux, puis passe par Guingamp.",
+  "4 titres de champion de suite avec Lyon, puis le doublé Premier League-FA Cup en 2010.",
+  "En finale de la Coupe du monde 2006, c'est lui qui obtient le penalty transformé par Zidane."
+ ],
+ "answer": {
+  "first": "Florent",
+  "last": "Malouda",
+  "note": "80 sélections, 9 buts, et la C1 2012 avec Chelsea."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Florent_Malouda",
+  "https://www.fff.fr/equipe-nationale/joueur/8594-malouda-florent/fiche.html"
+ ],
+ "caption": "Champion en France et en Angleterre… Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #ligue1 #premierleague #football #foot #footballtiktok #pourtoi"
+}

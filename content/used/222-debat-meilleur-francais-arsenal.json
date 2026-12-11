@@ -1,0 +1,51 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · ARSENAL",
+  "title": "Le meilleur Français de l'histoire d'Arsenal ?",
+  "sub": "3 légendes. Un seul trône à Londres."
+ },
+ "candidates": [
+  {
+   "name": "Thierry Henry",
+   "short": "HENRY",
+   "color": "red",
+   "sub": "Le Roi · 1999-2007",
+   "facts": [
+    "228 buts : meilleur buteur de l'histoire du club.",
+    "4 fois meilleur buteur de Premier League."
+   ]
+  },
+  {
+   "name": "Patrick Vieira",
+   "short": "VIEIRA",
+   "color": "gold",
+   "sub": "Le capitaine · 1996-2005",
+   "facts": [
+    "Capitaine des Invincibles, champions sans aucune défaite en 2003-04.",
+    "Son dernier ballon à Arsenal : le tir au but vainqueur de la finale de FA Cup 2005."
+   ]
+  },
+  {
+   "name": "Robert Pirès",
+   "short": "PIRÈS",
+   "color": "blue",
+   "sub": "L'artiste · 2000-2006",
+   "facts": [
+    "Élu joueur de l'année par les journalistes anglais (FWA) lors du doublé 2002.",
+    "But vainqueur en finale de FA Cup 2003 contre Southampton."
+   ]
+  }
+ ],
+ "end_sub": "Henry, Vieira ou Pirès ? Un nom en commentaire.",
+ "end_note": "Et si t'en vois un 4e, balance-le.",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://arsenal.com/node/7367",
+  "https://arsenal.com/node/7753",
+  "https://arsenal.com/node/7594",
+  "https://premierleague.com/hall-of-fame/inductees/patrick-vieira",
+  "https://en.wikipedia.org/wiki/Robert_Pires"
+ ],
+ "caption": "Henry, Vieira ou Pirès : le vrai roi français d'Arsenal ? 👑👇\n#arsenal #henry #vieira #pires #premierleague #debatfoot #football #foot #footballtiktok #pourtoi"
+}
