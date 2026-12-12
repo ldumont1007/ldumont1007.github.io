@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à Dieppe en 1970, il signe à Monaco à 18 ans et joue la finale de la Coupe de France dès 1989.",
+  "Wenger le lance à Monaco, puis le fait venir à Arsenal : doublé championnat-Coupe dès 1998.",
+  "Le 12 juillet 1998, il marque le 3e but des Bleus en finale de la Coupe du monde contre le Brésil."
+ ],
+ "answer": {
+  "first": "Emmanuel",
+  "last": "Petit",
+  "note": "63 sélections, 6 buts, champion du monde 98 et d'Europe 2000."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Emmanuel_Petit",
+  "https://www.fourfourtwo.com/features/with-five-minutes-left-i-yelled-at-frank-leboeuf-that-my-dream-had-come-true-he-said-what-just-concentrate-on-the-game-then-i-scored-to-make-it-3-0-emmanuel-petit-on-frances-1998-world-cup-win",
+  "https://www.fff.fr/equipe-nationale/joueur/8605-petit-emmanuel/fiche.html"
+ ],
+ "caption": "Doublé en Angleterre + champion du monde en 98. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #premierleague #ligue1 #football #foot #footballtiktok #pourtoi"
+}

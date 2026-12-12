@@ -1,0 +1,49 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes croates",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Modric",
+    "Suker",
+    "Boban"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Rakitic",
+    "Mandzukic",
+    "Prosinecki"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Perisic",
+    "Srna",
+    "Subasic"
+   ]
+  }
+ ],
+ "trap": [
+  "Modric",
+  "Suker"
+ ],
+ "pick": [
+  "Boban",
+  "Prosinecki",
+  "Srna"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Modric · Mandzukic · Perisic",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.fourfourtwo.com/features/the-best-croatian-players-ever",
+  "https://bleacherreport.com/articles/2084574-croatias-all-time-greatest-xi"
+ ],
+ "caption": "12M pour 3 légendes croates. Modric ou Suker ? Ton trio 👇\n#croatie #modric #suker #mandzukic #defifoot #football #foot #footballtiktok #pourtoi"
+}

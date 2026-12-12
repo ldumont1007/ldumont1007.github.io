@@ -1,0 +1,52 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · CHELSEA",
+  "title": "Le meilleur Français de l'histoire de Chelsea ?",
+  "sub": "3 légendes. Un seul trône à Stamford Bridge."
+ },
+ "candidates": [
+  {
+   "name": "N'Golo Kanté",
+   "short": "KANTÉ",
+   "color": "blue",
+   "sub": "Le poumon · 2016-2023",
+   "facts": [
+    "Champion en 2017 et élu joueur de l'année par les joueurs ET les journalistes.",
+    "Homme du match de la finale de C1 2021 gagnée contre City."
+   ]
+  },
+  {
+   "name": "Claude Makélélé",
+   "short": "MAKÉLÉLÉ",
+   "color": "gold",
+   "sub": "Le métronome · 2003-2008",
+   "facts": [
+    "2 titres de champion d'Angleterre, en 2005 et 2006.",
+    "217 matchs avec les Blues."
+   ]
+  },
+  {
+   "name": "Marcel Desailly",
+   "short": "DESAILLY",
+   "color": "red",
+   "sub": "Le roc · 1998-2004",
+   "facts": [
+    "Capitaine du club entre l'ère Wise et l'ère Terry.",
+    "FA Cup 2000, dernière finale du vieux Wembley."
+   ]
+  }
+ ],
+ "end_sub": "Kanté, Makélélé ou Desailly ? Un nom en commentaire.",
+ "end_note": "Et si t'en vois un 4e, balance-le.",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/news/0269-12650d446385-97137fef37d2-1000--champions-league-final-player-of-the-match-n-golo-kante/",
+  "https://www.rte.ie/sport/soccer/2017/0423/869724-ngolo-kante-named-pfa-player-of-the-year",
+  "https://itv.com/news/2017-05-08/chelsea-midfielder-ngolo-kante-wins-football-writers-award",
+  "https://thechels.info/wiki/Claude_Mak%C3%A9l%C3%A9l%C3%A9",
+  "https://www.si.com/soccer/best-chelsea-players-of-all-time-ranked",
+  "https://www.chelseafc.com/en/news/article/from-the-archive-desailly-recalls-his-baptism-of-fire-in-english-football"
+ ],
+ "caption": "Kanté, Makélélé ou Desailly : le vrai roi français de Chelsea ? 👑👇\n#chelsea #kante #makelele #desailly #premierleague #debatfoot #football #foot #footballtiktok #pourtoi"
+}

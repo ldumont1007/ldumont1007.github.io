@@ -1,0 +1,48 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "+1.",
+  "big_color": "red",
+  "title": "Le jour où Lille a pris le titre au PSG de Neymar et Mbappé",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "SAISON 2020-21",
+   "big": "7 sur 8.",
+   "body": "Le PSG vient de gagner 7 des 8 derniers championnats. Neymar, Mbappé, Di María : personne ne voit qui peut l'arrêter.",
+   "size": 95
+  },
+  {
+   "tag": "LE LOSC DE GALTIER",
+   "big": "35 ans.",
+   "body": "Devant, Burak Yilmaz, 35 ans, et le jeune Jonathan David. Derrière, la meilleure défense du championnat. Seulement 3 défaites.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "23 MAI 2021 · ANGERS",
+   "big": "1-2.",
+   "body": "Dernière journée. David ouvre le score, Yilmaz double sur penalty. Le PSG gagne à Brest… mais ça ne suffit pas.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "83 CONTRE 82",
+   "big": "Champion.",
+   "body": "Lille finit avec un point d'avance. 4e titre de son histoire, 10 ans après celui de 2011.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "Plus grosse surprise de la Ligue 1 récente ?",
+ "end_sub": "Lille 2021 ou Montpellier 2012 ? Réponds en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://thescore.com/fran/news/2176861",
+  "https://www.dailysabah.com/sports/football/yilmaz-and-david-score-as-lille-ends-psgs-reign-on-ligue-1-title/amp",
+  "https://nbcsports.com/soccer/news/usmnts-weah-and-lille-hold-on-to-win-ligue-1-by-one-point-over-psg"
+ ],
+ "caption": "Le PSG de Neymar et Mbappé battu par Lille pour 1 petit point 😳👇\n#losc #lille #ligue1 #psg #galtier #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}
