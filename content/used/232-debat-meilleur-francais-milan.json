@@ -1,0 +1,52 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · AC MILAN",
+  "title": "Le meilleur Français de l'histoire de l'AC Milan ?",
+  "sub": "3 légendes. Un seul trône à San Siro."
+ },
+ "candidates": [
+  {
+   "name": "Desailly",
+   "short": "DESAILLY",
+   "color": "red",
+   "sub": "Le roc · 1993-1998",
+   "facts": [
+    "Le 1er à gagner la C1 deux ans de suite avec 2 clubs : l'OM en 1993, Milan en 1994.",
+    "Buteur en finale 1994 : 4-0 contre le Barça de Cruyff."
+   ]
+  },
+  {
+   "name": "Maignan",
+   "short": "MAIGNAN",
+   "color": "gold",
+   "sub": "Le mur · arrivé en 2021",
+   "facts": [
+    "Champion d'Italie dès sa 1re saison, en 2022.",
+    "Élu meilleur gardien de Serie A 2021-22, avec 16 clean sheets."
+   ]
+  },
+  {
+   "name": "Théo",
+   "short": "THÉO",
+   "color": "teal",
+   "sub": "La fusée · 2019-2025",
+   "facts": [
+    "34 buts en 262 matchs, énorme pour un latéral.",
+    "Champion 2022, avec un rush de 95 mètres contre l'Atalanta."
+   ]
+  }
+ ],
+ "end_sub": "Desailly, Maignan ou Théo ? Un nom en commentaire.",
+ "end_note": "Et si t'en vois un 4e, balance-le.",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/news/0222-0e9b66c641e2-13314d029f14-1000--morata-can-equal-desailly-sousa-and-eto-o",
+  "https://fr.uefa.com/uefachampionsleague/news/01e8-0e7500c80490-1766c2860bb9-1000--1993-94-ac-milan-4-0-fc-barcelona-compte-rendu/",
+  "https://sempremilan.com/official-maignan-named-goalkeeper-of-the-season-by-lega-serie-a-photo",
+  "https://global.espn.com/football/ac-milan/story/4396421/ac-milan-sign-mike-maignan-from-french-champions-lille",
+  "https://en.wikipedia.org/wiki/Th%C3%A9o_Hernandez",
+  "https://www.acmilan.com/en/news/articles/extra/2025-07-10/official-statement-theo-hernandez"
+ ],
+ "caption": "Desailly, Maignan ou Théo : le vrai roi français de Milan ? 👑👇\n#acmilan #desailly #maignan #theohernandez #seriea #debatfoot #football #foot #footballtiktok #pourtoi"
+}

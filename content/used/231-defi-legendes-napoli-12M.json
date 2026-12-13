@@ -1,0 +1,49 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes du Napoli",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Maradona",
+    "Osimhen",
+    "Kvaratskhelia"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Higuain",
+    "Cavani",
+    "Hamsik"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Mertens",
+    "Koulibaly",
+    "Insigne"
+   ]
+  }
+ ],
+ "trap": [
+  "Maradona",
+  "Osimhen"
+ ],
+ "pick": [
+  "Kvaratskhelia",
+  "Cavani",
+  "Mertens"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Maradona · Hamsik · Koulibaly",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.goal.com/en/lists/ultimate-napoli-dream-team-maradona-and-cavani-in-no-higuain/blt6d412497869a561d",
+  "https://en.wikipedia.com/wiki/List_of_SSC_Napoli_records_and_statistics"
+ ],
+ "caption": "12M pour 3 légendes du Napoli. Maradona ou Kvara ? Ton trio 👇\n#napoli #maradona #kvaratskhelia #cavani #seriea #defifoot #football #foot #footballtiktok #pourtoi"
+}

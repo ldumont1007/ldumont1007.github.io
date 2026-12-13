@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1970 sur l'île de Lifou, il débarque en métropole à 17 ans et se lance au FC Nantes.",
+  "Après la Sampdoria, il file au Real Madrid et gagne 2 Ligues des champions, en 1998 et 2000.",
+  "Milieu infatigable des Bleus : champion du monde 1998 et champion d'Europe 2000."
+ ],
+ "answer": {
+  "first": "Christian",
+  "last": "Karembeu",
+  "note": "53 sélections, 1 but. 2 fois élu meilleur joueur d'Océanie."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Christian_Karembeu",
+  "https://www.realmadrid.com/fr-FR/le-club/histoire/legendes-football/christian-karembeu",
+  "https://www.fff.fr/equipe-nationale/joueur/8439-karembeu-christian/fiche.html"
+ ],
+ "caption": "Double vainqueur de la C1 et champion du monde 98. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #realmadrid #ligue1 #football #foot #footballtiktok #pourtoi"
+}
