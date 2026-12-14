@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à Toulouse en 1987, il passe par Clairefontaine et fait ses débuts pros à Troyes.",
+  "Après 4 saisons à Saint-Étienne, il est champion de France 4 fois d'affilée avec Paris.",
+  "Champion du monde 2018, il a même eu droit à une chanson et une danse à son nom."
+ ],
+ "answer": {
+  "first": "Blaise",
+  "last": "Matuidi",
+  "note": "84 sélections, 9 buts. 3 fois champion d'Italie avec la Juventus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Blaise_Matuidi",
+  "https://www.fff.fr/equipe-nationale/joueur/8779-matuidi-blaise/fiche.html",
+  "https://ligue1.com/fr/articles/l1_article_304-retro-blaise-matuidi-un-charo-5-etoiles"
+ ],
+ "caption": "4 titres avec Paris et champion du monde 2018. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #psg #ligue1 #football #foot #footballtiktok #pourtoi"
+}

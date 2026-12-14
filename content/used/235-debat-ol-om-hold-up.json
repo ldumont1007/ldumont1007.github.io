@@ -1,0 +1,39 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · LIGUE 1",
+  "title": "OL 1-2 OM, le 13 décembre : hold-up ou victoire de patron ?",
+  "sub": "27 tirs pour Lyon. 6 pour Marseille."
+ },
+ "candidates": [
+  {
+   "name": "Hold-up",
+   "short": "HOLD-UP",
+   "color": "red",
+   "sub": "Le camp des sceptiques",
+   "facts": [
+    "27 tirs à 6 : du jamais vu pour une victoire de l'OM en Ligue 1 depuis 2006-07 (Opta).",
+    "Lyon a touché le poteau en fin de match. L'OM a tremblé jusqu'au bout."
+   ]
+  },
+  {
+   "name": "Patron",
+   "short": "PATRON",
+   "color": "teal",
+   "sub": "Le camp des convaincus",
+   "facts": [
+    "Doublé de Gouiri, dont un penalty, face à son club formateur.",
+    "L'OM est 2e, à 8 points du PSG, avec 8 victoires sur les 9 dernières journées."
+   ]
+  }
+ ],
+ "end_sub": "Hold-up ou patron ? Un mot en commentaire.",
+ "end_note": "Et l'OM peut-il aller chercher le PSG ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.beinsports.com/en-us/soccer/ligue-1/articles/lyon-1-2-marseille-gouiri-double-keeps-visitors-in-ligue-1-title-hunt-2026-12-13",
+  "https://www.foot01.com/ligue1/ol-om-marseille-soffre-lolympico-et-prend-ses-aises",
+  "https://m.dongqiudi.com/fr/live/4550967"
+ ],
+ "caption": "OL-OM le 13/12 : 27 tirs pour Lyon… et c'est l'OM qui gagne. Hold-up ? 👇\n#om #ol #olympico #gouiri #ligue1 #debatfoot #football #foot #footballtiktok #pourtoi"
+}

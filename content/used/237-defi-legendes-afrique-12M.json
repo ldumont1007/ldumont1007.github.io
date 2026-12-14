@@ -1,0 +1,54 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes africaines",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Drogba",
+    "Eto'o",
+    "Weah"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Salah",
+    "Yaya Touré",
+    "Mané"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Okocha",
+    "Mahrez",
+    "Kanu"
+   ]
+  }
+ ],
+ "subs": {
+  "Weah": "Ballon d'Or 1995",
+  "Eto'o": "4 trophées CAF",
+  "Yaya Touré": "4 trophées CAF"
+ },
+ "trap": [
+  "Drogba",
+  "Eto'o"
+ ],
+ "pick": [
+  "Salah",
+  "Yaya Touré",
+  "Mané"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Drogba · Mané · Okocha",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.cafonline.com/news/the-rich-history-of-the-caf-mens-player-of-the-year-award/",
+  "https://en.wikipedia.org/wiki/African_Footballer_of_the_Year"
+ ],
+ "caption": "12M pour 3 légendes africaines. Okocha à 2M, scandale ? 😅 Ton trio ? 👇\n#drogba #etoo #salah #afrique #defifoot #football #foot #footballtiktok #pourtoi"
+}
