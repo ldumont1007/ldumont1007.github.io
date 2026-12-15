@@ -1,0 +1,50 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · BLEUS 2018",
+  "title": "Le vrai patron des Bleus champions du monde 2018 ?",
+  "sub": "Trois candidats. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Antoine Griezmann",
+   "short": "GRIEZMANN",
+   "color": "gold",
+   "sub": "Le cerveau",
+   "facts": [
+    "4 buts et 2 passes décisives au Mondial.",
+    "Ballon de bronze du tournoi, derrière Modrić et Hazard."
+   ]
+  },
+  {
+   "name": "Kylian Mbappé",
+   "short": "MBAPPÉ",
+   "color": "blue",
+   "sub": "La fusée",
+   "facts": [
+    "4 buts à 19 ans, dont un doublé contre l'Argentine en 8e.",
+    "2e ado de l'histoire à marquer en finale, après Pelé. Élu meilleur jeune."
+   ]
+  },
+  {
+   "name": "Raphaël Varane",
+   "short": "VARANE",
+   "color": "teal",
+   "sub": "Le mur",
+   "facts": [
+    "But de la tête en quart contre l'Uruguay (2-0).",
+    "Ligue des champions et Coupe du monde la même année."
+   ]
+  }
+ ],
+ "end_sub": "Griezmann, Mbappé ou Varane ? Un nom en commentaire.",
+ "end_note": "Et si c'était Kanté ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://inside.fifa.com/news/157-awards-piece-2986294",
+  "https://www.goal.com/en/news/how-kylian-mbappe-followed-in-pele-s-footsteps-twice-during-the-2018-world-cup/blt16ab010733a2cdc3",
+  "https://www.india.com/sports/fifa-world-cup-2018-final-france-vs-croatia-kylian-mbappe-becomes-first-teenager-since-legendary-pele-to-score-in-world-cup-final-3167881/",
+  "https://inside.fifa.com/news/2108--the-best--varane-669w-2991793"
+ ],
+ "caption": "Champions du monde 2018 : c'était qui le vrai patron des Bleus ? 🇫🇷👇\n#equipedefrance #lesbleus #griezmann #mbappe #varane #debatfoot #football #foot #footballtiktok #pourtoi"
+}

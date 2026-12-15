@@ -1,0 +1,48 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "5-4",
+  "big_color": "gold",
+  "title": "La finale la plus folle de l'histoire… perdue sur un but contre son camp",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "16 MAI 2001 · DORTMUND",
+   "big": "0-2.",
+   "body": "Finale de Coupe UEFA. Le petit Alavés, tombeur de l'Inter à San Siro, est mené 2-0 par Liverpool après 16 minutes.",
+   "size": 95
+  },
+  {
+   "tag": "51e MINUTE",
+   "big": "3-3.",
+   "body": "Mené 3-1 à la pause, Alavés revient : Javi Moreno marque 2 fois en 3 minutes.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "89e MINUTE",
+   "big": "4-4.",
+   "body": "Fowler croit avoir tué le match. Jordi Cruyff, le fils de Johan, égalise à 2 minutes de la fin. Prolongation, but en or.",
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "PROLONGATION",
+   "big": "5-4.",
+   "body": "Alavés finit à 9. Coup franc de McAllister, Geli dévie de la tête… dans son propre but. But en or, 4 minutes avant les tirs au but.",
+   "color": "red",
+   "size": 95
+  }
+ ],
+ "end_title": "La finale la plus folle de l'histoire ?",
+ "end_sub": "Tu en connais une plus folle ? En commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://uefa.com/uefaeuropaleague/news/0254-0d7b1e978a65-a92fb6106c91-1000--2000-01-liverpool-prevail-in-nine-goal-thriller",
+  "https://www.liverpoolfc.com/news/first-team/221761-may-16-2001-westfalenstadion-liverpool-5-4-alaves",
+  "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final"
+ ],
+ "caption": "Mené 0-2, revenu à 4-4… et battu sur un but contre son camp en or 😳👇\n#liverpool #alaves #coupeuefa #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}
