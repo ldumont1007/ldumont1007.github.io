@@ -1,0 +1,54 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de l'Uruguay",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Suárez",
+    "Cavani",
+    "Forlán"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Francescoli",
+    "Godín",
+    "Recoba"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Valverde",
+    "Lugano",
+    "Muslera"
+   ]
+  }
+ ],
+ "subs": {
+  "Forlán": "MVP au Mondial",
+  "Francescoli": "L'idole de Zidane"
+ },
+ "trap": [
+  "Suárez",
+  "Cavani"
+ ],
+ "pick": [
+  "Francescoli",
+  "Godín",
+  "Recoba"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Cavani · Godín · Valverde",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://inside.fifa.com/fr/tournaments/mens/worldcup/1990italy/news/enzo-francescoli-prince-celeste-1034090",
+  "https://www.si.com/soccer/2018/06/08/world-cup-countdown-6-days-go-reliving-fine-career-2010-golden-ball-winner-diego-forlan",
+  "https://www.goal.com/fr/news/quand-zidane-a-dormi-avec-le-maillot-de-francescoli/blta70f6f249d47f713"
+ ],
+ "caption": "12M pour 3 légendes uruguayennes. Valverde à 2M, scandale ? 😅 Ton trio ? 👇\n#uruguay #suarez #cavani #francescoli #defifoot #football #foot #footballtiktok #pourtoi"
+}

@@ -1,0 +1,51 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · LIGUE 1",
+  "title": "Le meilleur joueur de Ligue 1 des années 2010 ?",
+  "sub": "Trois monstres. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Zlatan Ibrahimović",
+   "short": "ZLATAN",
+   "color": "gold",
+   "sub": "Le roi",
+   "facts": [
+    "4 titres de champion de suite avec Paris (2013-2016).",
+    "38 buts en 31 matchs de L1 en 2015-16."
+   ]
+  },
+  {
+   "name": "Edinson Cavani",
+   "short": "CAVANI",
+   "color": "teal",
+   "sub": "El Matador",
+   "facts": [
+    "35 buts en L1 en 2016-17, meilleur joueur UNFP.",
+    "200 buts avec Paris : record du club jusqu'en 2023."
+   ]
+  },
+  {
+   "name": "Kylian Mbappé",
+   "short": "MBAPPÉ",
+   "color": "blue",
+   "sub": "La fusée",
+   "facts": [
+    "Champion avec Monaco en 2017 à 18 ans.",
+    "Meilleur buteur de L1 2018-19 avec 33 buts."
+   ]
+  }
+ ],
+ "end_sub": "Zlatan, Cavani ou Mbappé ? Un nom en commentaire.",
+ "end_note": "Et si c'était Neymar ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://ligue1.com/fr/articles/l1_article_283-ibrahimovic-un-passage-marquant-au-psg",
+  "https://www.tendanceouest.com/actualite-226771-trophees-unfp-edinson-cavani-paris-sg-elu-meilleur-joueur-de-l1",
+  "https://en.psg.fr/teams/first-team/content/kylian-mbappe-becomes-paris-saint-germains-all-time-top-scorer-2022-2023",
+  "https://www.goal.com/fr/news/ligue-1-mbappe-pepe-cavani-le-classement-final-des-meilleurs/1lf9yibpyx9oz125th1qqr1cw6",
+  "https://uefa.com/uefachampionsleague/news/0239-0e9705296864-da765038687e-1000--swashbuckling-monaco-end-17-year-french-title-wait"
+ ],
+ "caption": "Zlatan, Cavani ou Mbappé : le vrai roi de la Ligue 1 des années 2010 ? 👑👇\n#ligue1 #psg #zlatan #cavani #mbappe #debatfoot #football #foot #footballtiktok #pourtoi"
+}

@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né dans l'Eure en 1997, formé à Rennes, il marque en finale de Coupe d'Allemagne à 20 ans.",
+  "En 2017, le Barça paie 105 M€ (hors bonus) pour lui. Il y gagne 3 Ligas.",
+  "Arrivé à Paris en 2023, il gagne la Ligue des champions en 2025… puis le Ballon d'Or."
+ ],
+ "answer": {
+  "first": "Ousmane",
+  "last": "Dembélé",
+  "note": "Champion du monde 2018. Co-meilleur buteur de Ligue 1 2024-25 (21 buts)."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9",
+  "https://www.bundesliga.com/en/bundesliga/news/ousmane-dembele-france-world-cup-winner-career-borussia-dortmund-barcelona-22072",
+  "https://fr.apanews.net/not-to-be-missed/ousmane-dembele-sacre-ballon-dor-2025/"
+ ],
+ "caption": "Formé en Ligue 1, passé par Dortmund et le Barça. Tu le trouves en 1 indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #equipedefrance #quiz #football #foot #footballtiktok #pourtoi"
+}

@@ -1,0 +1,50 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "16 000",
+  "big_color": "gold",
+  "title": "Une ville de 16 000 habitants en finale de Coupe de France… contre le PSG",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "27 FÉVRIER 2018 · NANTES",
+   "big": "4-2.",
+   "body": "Les Herbiers, club vendéen de National (3e division), sortent Lens en quart aux tirs au but devant 21 146 spectateurs.",
+   "size": 95
+  },
+  {
+   "tag": "17 AVRIL 2018 · DEMI-FINALE",
+   "big": "2-0.",
+   "body": "Victoire contre Chambly, un autre club de National. Les Herbiers filent en finale, la première de leur histoire.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "8 MAI 2018 · STADE DE FRANCE",
+   "big": "73 772",
+   "body": "Plus de 4 fois la population de la ville en tribunes. Le PSG gagne 2-0 : Lo Celso, puis Cavani sur penalty.",
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "11 MAI 2018 · 3 JOURS APRÈS",
+   "big": "4-1.",
+   "body": "Défaite à Béziers lors de la dernière journée de National. Les Herbiers finissent 15e… et sont relégués.",
+   "color": "red",
+   "size": 95
+  }
+ ],
+ "end_title": "Le plus beau parcours de petit poucet ?",
+ "end_sub": "Calais, Quevilly ou Les Herbiers ? En commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2018_Coupe_de_France_final",
+  "https://www.si.com/soccer/2018/05/08/psg-les-herbiers-coupe-de-france-final-domestic-treble",
+  "https://www.fourfourtwo.com/news/les-herbiers-2-chambly-0-minnows-book-their-place-coupe-de-france-final",
+  "https://www.maxifoot.fr/match/les-herbiers-lens-20180227.htm",
+  "https://www.fourfourtwo.com/news/coupe-de-france-finalists-les-herbiers-relegated-third-tier"
+ ],
+ "caption": "En finale au Stade de France… puis relégués 3 jours plus tard 😳👇\n#coupedefrance #lesherbiers #petitpoucet #psg #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}
