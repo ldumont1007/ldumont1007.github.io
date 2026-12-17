@@ -1,0 +1,27 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Formé au Havre, il part en Angleterre à 16 ans… puis file en Italie quelques années plus tard.",
+  "Golden Boy 2013, il remporte 4 titres de champion d'Italie avec la Juventus.",
+  "En 2016, il devient le joueur le plus cher du monde (105 M€). En 2018, il marque en finale du Mondial."
+ ],
+ "answer": {
+  "first": "Paul",
+  "last": "Pogba",
+  "note": "Vainqueur de la Ligue Europa 2017 avec Manchester United, élu meilleur joueur de la compétition."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.asmonaco.com/en/scudetti-ballon-dor-2018-paul-pogbas-career-in-11-dates/",
+  "https://www.thescore.com/epl/news/1026236",
+  "https://www.manutd.com/en/news/detail/man-united-midfielder-paul-pogba-wins-the-2018-world-cup-with-france",
+  "https://www.Wikipedia.org/wiki/Paul_Pogba"
+ ],
+ "caption": "Golden Boy, Juve, finale de Mondial… Tu le trouves dès l'indice 1 ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #juventus #quiz #football #foot #footballtiktok #pourtoi"
+}

@@ -1,0 +1,41 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · SERIE A",
+  "title": "Le meilleur Français de l'histoire de l'Inter ?",
+  "sub": "Deux époques. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Youri Djorkaeff",
+   "short": "DJORKAEFF",
+   "color": "violet",
+   "sub": "Le Snake",
+   "facts": [
+    "Coupe UEFA 1998 : 3-0 contre la Lazio au Parc des Princes.",
+    "39 buts en 127 matchs, et un retourné culte contre la Roma."
+   ]
+  },
+  {
+   "name": "Marcus Thuram",
+   "short": "THURAM",
+   "color": "blue",
+   "sub": "L'actuel",
+   "facts": [
+    "Champion d'Italie 2024 dès sa 1re saison au club.",
+    "50 buts avec l'Inter, cap atteint en avril 2026."
+   ]
+  }
+ ],
+ "end_sub": "Djorkaeff ou Thuram ? Un nom en commentaire.",
+ "end_note": "Un autre Français mérite sa place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.inter.it/en/news/2022-03-09-compleanno-djorkaeff",
+  "https://uefa.com/uefaeuropaleague/news/0215-0e8aa76918b7-2ca3c375dfad-1000--djorkaeff-s-uefa-cup-glory-day-at-inter",
+  "https://www.inter.it/it/notizie/2016-02-29-djorkaeff-la-rovesciata-alla-roma-un-momento-interista",
+  "https://sport.sky.it/calcio/serie-a/thuram-inter-scudetto-2024",
+  "https://www.inter.it/en/news/thuram-50-goals-for-inter"
+ ],
+ "caption": "Djorkaeff ou Thuram : le vrai roi français de l'Inter ? 🖤💙👇\n#inter #intermilan #djorkaeff #thuram #seriea #debatfoot #football #foot #footballtiktok #pourtoi"
+}

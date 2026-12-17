@@ -1,0 +1,26 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes du LOSC",
+ "tiers": [
+  {"price": 6, "names": ["Hazard", "Osimhen", "J. David"]},
+  {"price": 4, "names": ["Cabaye", "Gervinho", "M. Sow"]},
+  {"price": 2, "names": ["Mavuba", "Maignan", "Leão"]}
+ ],
+ "subs": {
+  "Hazard": "MVP L1 x2",
+  "M. Sow": "Roi buteur 2011"
+ },
+ "trap": ["Hazard", "Osimhen"],
+ "pick": ["Cabaye", "Gervinho", "M. Sow"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Hazard · Gervinho · Maignan",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://fr.uefa.com/news-media/news/01f1-0e78824bc34b-b417be221d53-1000--hazard-meilleur-joueur-de-la-saison-en-france/",
+  "https://www.dhnet.be/sports/football/2012/05/14/eden-hazard-sacre-meilleur-joueur-de-ligue-1-KJQ26NXLQZGWFB2UDU3RMETPTM/",
+  "https://www.maxifoot.fr/football/article-12628.htm"
+ ],
+ "caption": "12M pour 3 légendes du LOSC. Maignan à 2M, cadeau ? 😅 Ton trio ? 👇\n#losc #lille #hazard #osimhen #defifoot #football #foot #footballtiktok #pourtoi"
+}
