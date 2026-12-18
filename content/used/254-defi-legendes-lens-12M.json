@@ -1,0 +1,26 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes du RC Lens",
+ "tiers": [
+  {"price": 6, "names": ["Varane", "Šmicer", "Openda"]},
+  {"price": 4, "names": ["S. Fofana", "Vairelles", "Clauss"]},
+  {"price": 2, "names": ["Warmuz", "Wallemme", "B. Samba"]}
+ ],
+ "subs": {
+  "Varane": "Formé au club",
+  "Warmuz": "Champion 1998",
+  "Wallemme": "Capitaine 1998"
+ },
+ "trap": ["Varane", "Šmicer"],
+ "pick": ["S. Fofana", "Vairelles", "Clauss"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Varane · Vairelles · Warmuz",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/1997%E2%80%9398_RC_Lens_season",
+  "https://www.90min.com/fr/posts/le-meilleur-xi-de-l-histoire-du-rc-lens"
+ ],
+ "caption": "12M pour 3 légendes Sang et Or. Warmuz à 2M, c'est du vol ? 😅 Ton trio ? 👇\n#rclens #lens #sangetor #varane #defifoot #football #foot #footballtiktok #pourtoi"
+}

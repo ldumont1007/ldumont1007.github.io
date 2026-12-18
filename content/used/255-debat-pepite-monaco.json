@@ -1,0 +1,50 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · AS MONACO",
+  "title": "La plus grande pépite jamais sortie de Monaco ?",
+  "sub": "Trois champions du monde. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Henry",
+   "short": "HENRY",
+   "color": "red",
+   "sub": " ",
+   "facts": [
+    "Champion de France 1997, à 19 ans.",
+    "142 matchs avec Monaco avant de filer à la Juve."
+   ]
+  },
+  {
+   "name": "Trezeguet",
+   "short": "TREZEGUET",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "Champion de France en 1997 et en 2000.",
+    "62 buts en 125 matchs avec Monaco."
+   ]
+  },
+  {
+   "name": "Mbappé",
+   "short": "MBAPPÉ",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "Champion de France 2017 à 18 ans.",
+    "26 buts toutes compétitions cette saison-là."
+   ]
+  }
+ ],
+ "end_sub": "Henry, Trezeguet ou Mbappé ? Un nom en commentaire.",
+ "end_note": "Un autre Monégasque mérite sa place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.asmonaco.com/en/thierry-henry-pure-product-of-as-monaco/",
+  "https://www.asmonaco.com/en/david-trezeguet-champion-comes-home/",
+  "https://www.besoccer.com/new/mbappe-s-2016-17-opta-stats",
+  "https://fr.uefa.com/uefachampionsleague/news/023c-0e97ae31b903-e19137b622b1-1000--mbappe-cap-sur-la-capitale/"
+ ],
+ "caption": "Henry, Trezeguet ou Mbappé : la plus grande pépite de Monaco ? 🔴⚪👇\n#asmonaco #monaco #henry #trezeguet #mbappe #debatfoot #football #foot #footballtiktok #pourtoi"
+}

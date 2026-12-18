@@ -1,0 +1,27 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Il a soulevé une FA Cup en Angleterre… mais c'est dans sa ville natale qu'il est devenu une légende.",
+  "En 2015, il est élu meilleur joueur de Ligue 1 et finit meilleur buteur avec 27 buts.",
+  "Formé à l'OL, il part à Arsenal en 2017 et revient à Lyon libre en 2022."
+ ],
+ "answer": {
+  "first": "Alexandre",
+  "last": "Lacazette",
+  "note": "71 buts en 206 matchs avec Arsenal, meilleur buteur du club en 2017-18 et 2020-21."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.ligue1.com/Articles/NEWS/2020/06/18/lacazette-wins-player-of-year",
+  "https://www.rtbf.be/article/lacazette-sacre-meilleur-joueur-du-championnat-de-france-8982908",
+  "https://www.espn.com/football/soccer-transfers/story/4680300/alexandre-lacazette-returns-to-lyon-after-leaving-arsenal",
+  "https://en.wikipedia.org/wiki/Alexandre_Lacazette"
+ ],
+ "caption": "Meilleur joueur de L1, FA Cup… Tu le trouves dès l'indice 1 ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #premierleague #quiz #football #foot #footballtiktok #pourtoi"
+}
