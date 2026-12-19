@@ -1,0 +1,51 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · ANNÉES 90",
+  "title": "Le roi de la D1 des années 90 ?",
+  "sub": "Trois monstres. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Papin",
+   "short": "PAPIN",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "Meilleur buteur de D1 cinq saisons de suite avec l'OM.",
+    "Ballon d'Or 1991, en jouant à Marseille."
+   ]
+  },
+  {
+   "name": "Weah",
+   "short": "WEAH",
+   "color": "red",
+   "sub": " ",
+   "facts": [
+    "Champion de France 1994 avec le PSG.",
+    "Meilleur buteur de la C1 1994-95, Ballon d'Or 1995."
+   ]
+  },
+  {
+   "name": "Zidane",
+   "short": "ZIDANE",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "Meilleur joueur de D1 1995-96 avec Bordeaux.",
+    "Finale de Coupe UEFA 1996 après avoir sorti l'AC Milan."
+   ]
+  }
+ ],
+ "end_sub": "Papin, Weah ou Zidane ? Un nom en commentaire.",
+ "end_note": "Un autre joueur des 90s mérite sa place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jean-Pierre_Papin",
+  "https://www.ligue1.com/Articles/NEWS/2020/03/27/legend-jean-pierre-papin",
+  "https://en.wikipedia.org/wiki/George_Weah",
+  "https://ligue1.com/fr/articles/l1_article_5570-quand-zinedine-zidane-evoluait-en-ligue-1-mc-donald-s",
+  "https://www.uefa.com/uefaeuropaleague/news/0250-0c50f0a28936-3df7b95f7433-1000--1995-96-klinsmann-sparks-bayern-triumph/"
+ ],
+ "caption": "Papin, Weah ou Zidane : le roi de la D1 des années 90 ? 👑👇\n#papin #weah #zidane #debatfoot #football #foot #footballtiktok #pourtoi"
+}

@@ -1,0 +1,54 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "La Roma de 2001",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Totti",
+    "Batistuta",
+    "Cafu"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Montella",
+    "Samuel",
+    "Emerson"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Candela",
+    "Zebina",
+    "Nakata"
+   ]
+  }
+ ],
+ "subs": {
+  "Totti": "Capitaine",
+  "Candela": "Français",
+  "Zebina": "Français"
+ },
+ "trap": [
+  "Totti",
+  "Batistuta"
+ ],
+ "pick": [
+  "Montella",
+  "Samuel",
+  "Emerson"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Cafu · Montella · Candela",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.asroma.com/en/news/44260/the-class-of-2000-01-revisiting-romas-scudetto-winning-side",
+  "https://en.wikipedia.org/wiki/2000%E2%80%9301_AS_Roma_season"
+ ],
+ "caption": "12M pour 3 champions de la Roma 2001. Candela à 2M, c'est du vol ? 😅 Ton trio ? 👇\n#asroma #totti #seriea #defifoot #football #foot #footballtiktok #pourtoi"
+}

@@ -1,0 +1,50 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "C1",
+  "big_color": "red",
+  "title": "Brest découvre l'Europe… directement en Ligue des champions",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "SAISON 2023-24",
+   "big": "3e",
+   "body": "Brest termine 3e de Ligue 1 avec 61 points, le meilleur classement de son histoire. Sa toute première qualif européenne : la C1.",
+   "size": 95
+  },
+  {
+   "tag": "19 SEPTEMBRE 2024",
+   "big": "2-1",
+   "body": "Premier match européen, première victoire contre Sturm Graz. Le stade de Brest n'étant pas aux normes UEFA, le club joue à Guingamp.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "1er OCTOBRE 2024",
+   "big": "0-4",
+   "body": "Brest atomise Salzbourg en Autriche. Il finit la phase de ligue 18e sur 36 avec 13 points : direction les barrages.",
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "FÉVRIER 2025 · BARRAGES",
+   "big": "0-10",
+   "body": "Le tirage offre… le PSG. 3-0 à l'aller, 7-0 au Parc : la plus lourde défaite d'un club français en Ligue des champions.",
+   "color": "red",
+   "size": 95
+  }
+ ],
+ "end_title": "Conte de fées ou fin cruelle ?",
+ "end_sub": "Un mot en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/news/0296-1cfce16b4dad-e788b217354c-1000--brest-vs-paris-saint-germain-facts",
+  "https://wikiwand.com/en/articles/2024%E2%80%9325_Stade_Brestois_29_season",
+  "https://www.goal.com/fr/news/salzbourg-brest-0-4-les-brestois-cartonnent-en-autriche-et-enchainent/blt7217edd75ab970c7",
+  "https://www.goal.com/en/lists/liverpool-barca-beware-psg-romp-biggest-ever-european-win-brest-set-up-blockbuster-last-16-champions-league-tie/blte797ff41629ece3e",
+  "https://www.psg.fr/matchs/football-masculin/20242025/brest-vs-paris-2025-02-11/"
+ ],
+ "caption": "Brest, 1re qualif européenne de son histoire : direct en Ligue des champions 🤯👇\n#stadebrestois #liguedeschampions #psg #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

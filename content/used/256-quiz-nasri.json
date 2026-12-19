@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1987 dans la région marseillaise, il entre au centre de formation de l'OM à 9 ans et débute en pro à 17 ans.",
+  "Élu meilleur jeune joueur de Ligue 1 en 2007, il traverse la Manche à l'été 2008 pour rejoindre Arsenal.",
+  "Champion d'Angleterre en 2012 et en 2014 avec Manchester City, il compte 41 sélections chez les Bleus."
+ ],
+ "answer": {
+  "first": "Samir",
+  "last": "Nasri",
+  "note": "5 buts en équipe de France."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Samir_Nasri",
+  "https://www.fff.fr/equipe-nationale/joueur/8807-nasri-samir/fiche.html",
+  "https://fourfourtwo.com/news/on-this-day-in-2008-arsenal-sign-samir-nasri-from-marseille-1594379377000"
+ ],
+ "caption": "Formé à l'OM, champion en Angleterre. Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #om #premierleague #football #foot #footballtiktok #pourtoi"
+}
