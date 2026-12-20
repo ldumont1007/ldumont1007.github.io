@@ -1,0 +1,50 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "9",
+  "big2": "contre 11",
+  "big_color": "gold",
+  "title": "Le Cameroun fait tomber les champions du monde",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "8 JUIN 1990 · SAN SIRO",
+   "big": "1-0",
+   "body": "Match d'ouverture du Mondial. Le Cameroun bat l'Argentine de Maradona, championne du monde en titre. Omam-Biyik marque de la tête à la 67e.",
+   "size": 95
+  },
+  {
+   "tag": "DEUX CARTONS ROUGES",
+   "big": "9",
+   "body": "Kana-Biyik est exclu à la 61e, Massing juste avant la fin. Les Lions indomptables finissent à 9… et tiennent jusqu'au bout.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "ROGER MILLA, 38 ANS",
+   "big": "4",
+   "body": "Le vétéran plante 4 buts : 2 contre la Roumanie, 2 en prolongation contre la Colombie. Le Cameroun devient le 1er pays africain en quart.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "QUART CONTRE L'ANGLETERRE",
+   "big": "2-3",
+   "body": "Le Cameroun mène 2-1 à 7 minutes de la fin. Lineker égalise sur penalty, puis récidive en prolongation. Fin du rêve à Naples.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "Cameroun 1990 ou Maroc 2022 ?",
+ "end_sub": "Le plus grand exploit africain en Coupe du monde ? Réponds en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.sportsmole.co.uk/football/argentina/world-cup/feature/otd-cameroon-shock-holders-argentina_158848.html",
+  "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-cameroon-s-indomitable-lions-stun-argentina-in-1990-1.3478973",
+  "https://www.si.com/ultimate-world-cup-team-overperformance-cameroon-1990",
+  "https://uk.sports.yahoo.com/news/england-pulled-fire-against-milla-110043667.html"
+ ],
+ "caption": "À 9 contre 11, le Cameroun a fait tomber les champions du monde 🦁👇\n#cameroun #coupedumonde #rogermilla #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

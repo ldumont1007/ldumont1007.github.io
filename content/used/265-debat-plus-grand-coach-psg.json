@@ -1,0 +1,51 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · PSG",
+  "title": "Le plus grand coach de l'histoire du PSG ?",
+  "sub": "Trois époques. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Luis Fernandez",
+   "short": "FERNANDEZ",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "Coupe des coupes 1996 : le 1er trophée européen du PSG.",
+    "1er coach français à gagner une Coupe d'Europe."
+   ]
+  },
+  {
+   "name": "Laurent Blanc",
+   "short": "BLANC",
+   "color": "teal",
+   "sub": " ",
+   "facts": [
+    "11 trophées nationaux sur 12 possibles en 3 saisons.",
+    "96 points en 2015-16, champion après 30 journées."
+   ]
+  },
+  {
+   "name": "Luis Enrique",
+   "short": "ENRIQUE",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "Deux Ligues des champions d'affilée : 2025 et 2026.",
+    "Ligue 1, Coupe de France et C1 la même saison (2024-25)."
+   ]
+  }
+ ],
+ "end_sub": "Fernandez, Blanc ou Luis Enrique ? Un nom en commentaire.",
+ "end_note": "Un autre coach mérite sa place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.psg.fr/content/il-y-a-30-ans-paris-remportait-la-coupe-des-vainqueurs-de-coupe",
+  "https://www.fourfourtwo.com/news/eleven-trophies-and-records-galore-best-stats-blancs-psg-reign",
+  "https://www.psg.fr/content/un-quadruple-historique-pour-le-paris-saint-germain/",
+  "https://www.psg.fr/en/content/a-new-record-for-luis-enrique-havre-ac-paris-saint-germain-ligue-1-2026-2027",
+  "https://fr.uefa.com/uefachampionsleague/news/02a5-20c0308e844d-63210800ee1f-1000--paris-conserve-la-champions-league-aux-tirs-au-but-face-a-ar/"
+ ],
+ "caption": "Fernandez, Blanc ou Luis Enrique : le plus grand coach du PSG ? 🔴🔵👇\n#psg #luisenrique #laurentblanc #debatfoot #football #foot #footballtiktok #pourtoi"
+}

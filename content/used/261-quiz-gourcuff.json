@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1986 en Bretagne, formé à Lorient puis à Rennes, il débute en pro avec le Stade rennais en 2004.",
+  "Recruté par l'AC Milan en 2006, il gagne la Ligue des champions 2007… sans jouer la finale.",
+  "Champion de France 2009 et élu meilleur joueur de L1 avec Bordeaux, il signe à l'OL en 2010 pour 22 M€."
+ ],
+ "answer": {
+  "first": "Yoann",
+  "last": "Gourcuff",
+  "note": "31 sélections, 4 buts en équipe de France."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Yoann_Gourcuff",
+  "https://www.fff.fr/equipe-nationale/joueur/8573-gourcuff-yoann/fiche.html",
+  "https://www.fourfourtwo.com/news/gourcuff-finalises-lyon-switch"
+ ],
+ "caption": "Champion d'Europe sans jouer la finale. Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #equipedefrance #football #foot #footballtiktok #pourtoi"
+}

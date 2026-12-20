@@ -1,0 +1,53 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Les Bleus de 2006",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Zidane",
+    "Henry",
+    "Vieira"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Ribéry",
+    "Makelele",
+    "Thuram"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Sagnol",
+    "Malouda",
+    "Abidal"
+   ]
+  }
+ ],
+ "subs": {
+  "Zidane": "Capitaine"
+ },
+ "trap": [
+  "Zidane",
+  "Henry"
+ ],
+ "pick": [
+  "Ribéry",
+  "Makelele",
+  "Thuram"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Vieira · Thuram · Malouda",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.thesoccerworldcups.com/rosters/2006_france_players.php",
+  "https://www.11v11.com/competitions/fifa-world-cup/2006/squads/france/",
+  "https://www.fff.fr/article/8524-2006-les-adieux-d-un-geant.html"
+ ],
+ "caption": "12M pour 3 finalistes du Mondial 2006. Ribéry à 4M, c'est du vol ? 😅👇\n#equipedefrance #zidane #coupedumonde #defifoot #football #foot #footballtiktok #pourtoi"
+}
