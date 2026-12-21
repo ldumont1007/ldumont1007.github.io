@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "31-0",
+  "big_color": "gold",
+  "title": "Le plus gros score de l'histoire du foot international",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "9 AVRIL 2001",
+   "big": "22-0",
+   "body": "Qualifs du Mondial 2002. L'Australie écrase Tonga 22-0 : nouveau record du monde. Il va tenir… 48 heures.",
+   "size": 95
+  },
+  {
+   "tag": "11 AVRIL · COFFS HARBOUR",
+   "big": "15 ans",
+   "body": "En face, les Samoa américaines, privées de la moitié de leurs internationaux par les règles d'éligibilité. Plusieurs joueurs ont environ 15 ans.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "À LA MI-TEMPS",
+   "big": "16-0",
+   "body": "Et ça ne s'arrête pas. Score final : 31-0. Le tableau d'affichage, perdu, a même affiché 32-0.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "ARCHIE THOMPSON",
+   "big": "13",
+   "body": "13 buts à lui tout seul : record du monde pour un joueur en match international. Son coéquipier David Zdrilic en met 8.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "Fallait arrêter le match ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://inside.fifa.com/fr/news/31-0-l-histoire-derriere-un-incroyable-record",
+  "https://en.wikipedia.org/wiki/Australia_31%E2%80%930_American_Samoa",
+  "https://www.guinnessworldrecords.com/world-records/76815-most-goals-scored-in-an-international-individual",
+  "https://www.cbc.ca/sports/soccer/australians-set-world-cup-soccer-scoring-record-1.254320"
+ ],
+ "caption": "31-0 en match officiel, avec un joueur qui en met 13 tout seul 🤯👇\n#australie #recordfoot #histoiredufoot #coupedumonde #football #foot #footballtiktok #pourtoi"
+}

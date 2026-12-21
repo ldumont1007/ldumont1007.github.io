@@ -1,0 +1,28 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes des Spurs",
+ "tiers": [
+  {"price": 6, "names": ["Kane", "Bale", "Modrić"]},
+  {"price": 4, "names": ["Son", "Ginola", "Hoddle"]},
+  {"price": 2, "names": ["Lloris", "Klinsmann", "Gascoigne"]}
+ ],
+ "subs": {
+  "Kane": "Record de buts",
+  "Ginola": "Élu joueur 1999",
+  "Lloris": "11 saisons au club"
+ },
+ "trap": ["Kane", "Bale"],
+ "pick": ["Son", "Ginola", "Hoddle"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Kane · Ginola · Lloris",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.tottenhamhotspur.com/the-club/history/legends/david-ginola",
+  "https://www.fourfourtwo.com/news/pfa-players-player-of-the-year-1999--david-ginola-1591704049000",
+  "https://www.tottenhamhotspur.com/the-club/history/legends/hugo-lloris",
+  "https://www.premierleague.com/news/3842653"
+ ],
+ "caption": "12M pour 3 légendes des Spurs. Lloris à 2M, c'est du vol ? 😅 Ton trio ? 👇\n#tottenham #spurs #lloris #ginola #defifoot #football #foot #footballtiktok #pourtoi"
+}

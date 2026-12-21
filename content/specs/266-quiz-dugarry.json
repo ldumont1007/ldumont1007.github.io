@@ -1,0 +1,27 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1972 près de Bordeaux, il plante un doublé contre le Milan en quart de C3 1996… puis signe au Milan.",
+  "Après Milan, le Barça et l'OM, il sort Birmingham de la zone rouge en 2003 : 5 buts en 4 matchs.",
+  "Champion du monde 1998 (buteur contre l'Afrique du Sud au Vélodrome) et champion d'Europe 2000."
+ ],
+ "answer": {
+  "first": "Christophe",
+  "last": "Dugarry",
+  "note": "55 sélections, 8 buts en équipe de France."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Christophe_Dugarry",
+  "https://www.fff.fr/equipe-nationale/joueur/8626-dugarry-christophe/fiche.html",
+  "https://www.fff.fr/article/8519-1998-premiere-etoile.html",
+  "https://players.fcbarcelona.com/en/player/249-dugarry-christophe-jerome-dugarry"
+ ],
+ "caption": "Doublé contre le Milan… puis signé au Milan. Tu le trouves à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #equipedefrance #bordeaux #football #foot #footballtiktok #pourtoi"
+}
