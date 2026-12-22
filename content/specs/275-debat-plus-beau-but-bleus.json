@@ -1,0 +1,49 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · ÉQUIPE DE FRANCE",
+  "title": "Le plus beau but des Bleus en grand tournoi ?",
+  "sub": "Trois chefs-d'œuvre. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Pavard 2018",
+   "short": "PAVARD",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "Reprise de volée contre l'Argentine pour égaliser à 2-2 en 8e (4-3).",
+    "Élu plus beau but du Mondial 2018 par les fans."
+   ]
+  },
+  {
+   "name": "Payet 2016",
+   "short": "PAYET",
+   "color": "red",
+   "sub": " ",
+   "facts": [
+    "Frappe en pleine lucarne à la 89e contre la Roumanie (2-1).",
+    "Match d'ouverture de l'Euro au Stade de France."
+   ]
+  },
+  {
+   "name": "Zidane 2004",
+   "short": "ZIDANE",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "Coup franc dans le temps additionnel contre l'Angleterre.",
+    "Puis un penalty dans la foulée : 2-1 à l'Euro 2004."
+   ]
+  }
+ ],
+ "end_sub": "Pavard, Payet ou Zidane ? Réponds en commentaire.",
+ "end_note": "Un autre but mérite sa place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://inside.fifa.com/en/news/pavard-s-stunner-voted-hyundai-goal-of-the-tournament",
+  "https://www.uefa.com/uefaeuro/history/news/0253-0d81749e107a-b8910b3cfc0d-1000--payet-stunner-gives-uefaeuro2016-hosts-france-opening-group/",
+  "https://www.uefa.com/uefaeuro/history/news/0253-0d7b43c46307-e8ccef8cee33-1000--zidane-strikes-stun-england-as-france-fight-back/"
+ ],
+ "caption": "Pavard, Payet ou Zidane : le plus beau but des Bleus ? ⚽👇\n#equipedefrance #pavard #payet #zidane #debatfoot #football #foot #footballtiktok #pourtoi"
+}

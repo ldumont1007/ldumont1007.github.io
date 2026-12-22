@@ -1,0 +1,57 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de Séville",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Ramos",
+    "Dani Alves",
+    "Rakitić"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Navas",
+    "Kanouté",
+    "Luis Fabiano"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Koundé",
+    "Palop",
+    "Banega"
+   ]
+  }
+ ],
+ "subs": {
+  "Navas": "Record en Liga",
+  "Kanouté": "Meilleur Africain",
+  "Palop": "Gardien buteur",
+  "Koundé": "Gagne la C3"
+ },
+ "trap": [
+  "Ramos",
+  "Dani Alves"
+ ],
+ "pick": [
+  "Navas",
+  "Kanouté",
+  "Luis Fabiano"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Ramos · Kanouté · Koundé",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://sevillafc.es/en/actual/news/jesus-navas-sevilla-fc-most-capped-player",
+  "https://www.uefa.com/uefachampionsleague/news/01ca-0e6ef5c51a7d-8fd839c5dd83-1000--kanoute-claims-african-honour",
+  "https://www.uefa.com/uefaeuropaleague/news/newsid=2355233.html",
+  "https://sevillafc.es/en/actual/news/match-report-uel-final-win-2020"
+ ],
+ "caption": "12M pour 3 légendes de Séville. Koundé à 2M, c'est cadeau ? 😅 Ton trio ? 👇\n#seville #sevillafc #kanoute #kounde #defifoot #football #foot #footballtiktok #pourtoi"
+}

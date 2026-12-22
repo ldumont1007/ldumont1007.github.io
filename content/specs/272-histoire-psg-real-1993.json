@@ -1,0 +1,47 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "4-1",
+  "big_color": "blue",
+  "title": "La remontada du PSG contre le Real… en 1993",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "ALLER · MADRID",
+   "big": "3-1",
+   "body": "Quart de finale de Coupe UEFA. Le PSG perd 3-1 au Bernabéu. Au retour, il faut gagner 2-0 au Parc.",
+   "size": 95
+  },
+  {
+   "tag": "18 MARS 1993 · PARC DES PRINCES",
+   "big": "3-0",
+   "body": "Weah de la tête, puis Ginola et Valdo en fin de match. À la 90e, Paris mène 3-0 : qualifié !",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "TEMPS ADDITIONNEL",
+   "big": "3-1",
+   "body": "Zamorano marque pour le Real. Avec le but à l'extérieur, c'est Madrid qui passe. Le Parc est sonné.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "90e+6",
+   "big": "4-1",
+   "body": "Dernier coup franc de Valdo, tête d'Antoine Kombouaré. Paris élimine le Real : 5-4 sur les deux matchs.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "Le match le plus fou de l'histoire du PSG ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://inside.fifa.com/fr/news/mars-1993-les-princes-parc-terrassent-les-rois-europe-2031631",
+  "https://en.psg.fr/teams/club/content/50-legendary-matches-real-capsize-at-the-parc"
+ ],
+ "caption": "Qualifié, éliminé, puis requalifié en quelques minutes : PSG-Real 1993 🤯👇\n#psg #realmadrid #histoiredufoot #parcdesprinces #kombouare #football #foot #footballtiktok #pourtoi"
+}

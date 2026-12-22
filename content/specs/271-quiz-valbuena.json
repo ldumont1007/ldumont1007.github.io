@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1984 en Gironde, recalé par Bordeaux, il se relance en National à Libourne avant d'exploser en Ligue 1 en 2006.",
+  "Champion de France 2010, il marque en finale de Coupe de la Ligue la même année… contre Bordeaux.",
+  "52 sélections, 8 buts chez les Bleus, dont un dès son 1er match et un au Mondial 2014 contre la Suisse (5-2)."
+ ],
+ "answer": {
+  "first": "Mathieu",
+  "last": "Valbuena",
+  "note": "Le « petit vélo » : 8 saisons à l'OM (2006-2014)."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mathieu_Valbuena",
+  "https://www.fff.fr/equipe-nationale/joueur/8799-valbuena-mathieu/fiche.html",
+  "https://ligue1.com/en/articles/l1_article_3342-"
+ ],
+ "caption": "Recalé par Bordeaux, il les punit en finale. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #equipedefrance #football #foot #footballtiktok #pourtoi"
+}
