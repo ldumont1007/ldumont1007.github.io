@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "0-2",
+  "big_color": "red",
+  "title": "Les Bleus presque éliminés du Mondial… puis la remontada de 2013",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "15 NOV. 2013 · KIEV",
+   "big": "2-0",
+   "body": "Barrage aller pour le Mondial 2014 : l'Ukraine bat la France 2-0. Les Bleus sont au bord du gouffre.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "19 NOV. 2013 · 22e MINUTE",
+   "big": "1-0",
+   "body": "Au Stade de France, il faut gagner 3-0. Mamadou Sakho ouvre le score sur une frappe de Ribéry repoussée.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "34e MINUTE",
+   "big": "2-0",
+   "body": "Karim Benzema double la mise. Juste après la pause, l'Ukraine finit à 10 : Khacheridi est exclu.",
+   "color": "blue",
+   "size": 95
+  },
+  {
+   "tag": "72e MINUTE",
+   "big": "3-0",
+   "body": "Encore Sakho ! 3-2 au total : la France est la 1re équipe à remonter 2 buts en barrage de Coupe du monde.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "La plus grande soirée de l'ère Deschamps ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.uefa.com/european-qualifiers/news/0253-0d7eeff63638-66bb84b7c290-1000--france-back-from-the-brink-against-ukraine",
+  "https://www.espn.com/soccer/report/_/gameId/382195",
+  "https://www.fff.fr/selection/matchs/2058-france-ukraine.html"
+ ],
+ "caption": "0-2 à l'aller, 3-0 au retour : les Bleus ont failli rater le Mondial 😱👇\n#equipedefrance #bleus #sakho #benzema #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

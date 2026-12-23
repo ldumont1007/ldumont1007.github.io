@@ -1,0 +1,58 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de Rennes",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Dembélé",
+    "Camavinga",
+    "Čech"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Doku",
+    "Gourcuff",
+    "Frei"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Wiltord",
+    "Silvestre",
+    "Mexer"
+   ]
+  }
+ ],
+ "subs": {
+  "Čech": "Avant Chelsea",
+  "Frei": "Top buteur L1",
+  "Silvestre": "Formé au club",
+  "Mexer": "But en finale"
+ },
+ "trap": [
+  "Dembélé",
+  "Camavinga"
+ ],
+ "pick": [
+  "Doku",
+  "Gourcuff",
+  "Frei"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Dembélé · Frei · Wiltord",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2004%E2%80%9305_Ligue_1",
+  "https://www.goal.com/fr/news/rennes-psg-2-2-un-rennes-renversant-detrone-paris-et-renoue-avec-la-gloire/1itgyvn5e4y621q8i1r7j4xsxf",
+  "https://www.uefa.com/uefachampionsleague/news/0254-0d7b43aaebd8-f7a83791b0eb-1000--chelsea-complete-cech-deal",
+  "https://en.wikipedia.org/wiki/Mika%C3%ABl_Silvestre",
+  "https://en.wikipedia.org/wiki/Sylvain_Wiltord"
+ ],
+ "caption": "12M pour 3 légendes de Rennes. Dembélé ou Camavinga, tu casses la tirelire ? 👇\n#staderennais #rennes #dembele #camavinga #defifoot #football #foot #footballtiktok #pourtoi"
+}

@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1987 à Clamart, passé par Clairefontaine, il débute en pro en 2004 dans le club qui écrase alors la Ligue 1.",
+  "4 titres de champion avec l'OL, puis un 5e avec l'OM en 2010, juste avant de partir à Newcastle.",
+  "17 buts en Ligue 1 avec Nice en 2015-16, puis le PSG, et une Coupe de France 2019 avec Rennes."
+ ],
+ "answer": {
+  "first": "Hatem",
+  "last": "Ben Arfa",
+  "note": "Le génie du dribble : 15 sélections, 2 buts chez les Bleus."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hatem_Ben_Arfa",
+  "https://www.fff.fr/equipe-nationale/joueur/8682-ben-arfa-hatem/fiche.html",
+  "https://ligue1.com/en/articles/l1_article_2092-happy-birthday-hatem-ben-arfa"
+ ],
+ "caption": "5 titres de champion et un talent fou. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #equipedefrance #football #foot #footballtiktok #pourtoi"
+}
