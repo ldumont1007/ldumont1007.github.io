@@ -1,0 +1,54 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes du FC Porto",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Deco",
+    "Falcao",
+    "Hulk"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Pepe",
+    "Carvalho",
+    "James"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Jardel",
+    "Vítor Baía",
+    "Quaresma"
+   ]
+  }
+ ],
+ "subs": {
+  "Deco": "But en finale C1",
+  "Falcao": "17 buts en C3",
+  "Carvalho": "C1 2004"
+ },
+ "trap": [
+  "Deco",
+  "Falcao"
+ ],
+ "pick": [
+  "Pepe",
+  "Carvalho",
+  "James"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Falcao · Pepe · Vítor Baía",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/news/0250-0c50f100f076-ecb0d9d85bb1-1000--2003-04-porto-pull-off-biggest-surprise",
+  "https://www.uefa.com/news/0250-0c50f81b7942-fac67f6ec49d-1000--seventeen-goal-falcao-signs-off-with-record/"
+ ],
+ "caption": "12M pour 3 légendes de Porto. Deco ou Falcao, tu casses la tirelire ? 👇\n#fcporto #porto #deco #falcao #defifoot #football #foot #footballtiktok #pourtoi"
+}

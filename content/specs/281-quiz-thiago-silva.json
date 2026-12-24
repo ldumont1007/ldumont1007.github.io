@@ -1,0 +1,25 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Défenseur central né en 1984 à Rio, il remporte la Serie A 2011 avec l'AC Milan.",
+  "Recruté par Paris en 2012, il soulève 7 titres de champion de France en 8 saisons.",
+  "Après la finale de C1 perdue contre le Bayern en 2020, il part à Chelsea… et gagne la C1 dès 2021."
+ ],
+ "answer": {
+  "first": "Thiago",
+  "last": "Silva",
+  "note": "Le capitaine du PSG : 315 matchs avec Paris."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.vavel.com/en/data/thiago-silva/bio/",
+  "https://www.ligue1.com/Articles/LEGENDS/2020/08/28/thiago-silva-chelsea-psg-profile-a-%E2%80%98monster%E2%80%99-in-paris"
+ ],
+ "caption": "Un capitaine légendaire de Ligue 1. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #liguedeschampions #football #foot #footballtiktok #pourtoi"
+}

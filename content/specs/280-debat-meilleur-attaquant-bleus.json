@@ -1,0 +1,50 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · ÉQUIPE DE FRANCE",
+  "title": "Le plus grand attaquant de l'histoire des Bleus ?",
+  "sub": "Trois légendes. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Thierry Henry",
+   "short": "HENRY",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "51 buts en 123 sélections avec les Bleus.",
+    "Champion du monde 1998 et champion d'Europe 2000."
+   ]
+  },
+  {
+   "name": "Olivier Giroud",
+   "short": "GIROUD",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "57 buts : il dépasse Henry au Mondial 2022.",
+    "Champion du monde 2018 avec les Bleus."
+   ]
+  },
+  {
+   "name": "Kylian Mbappé",
+   "short": "MBAPPÉ",
+   "color": "red",
+   "sub": " ",
+   "facts": [
+    "Il bat le record de Giroud au Mondial 2026.",
+    "Triplé en finale de Coupe du monde 2022."
+   ]
+  }
+ ],
+ "end_sub": "Henry, Giroud ou Mbappé ? Réponds en commentaire.",
+ "end_note": "Un autre nom mérite sa place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.fff.fr/article/8608-giroud-rejoint-henry.html",
+  "https://www.goal.com/fr/news/france-pologne-olivier-giroud-bat-record-thierry-henry-devient-seul-meilleur-buteur-bleus/blt03c6319d30cb05e2",
+  "https://www.ouest-france.fr/sport/coupe-du-monde/equipe-de-france-kylian-mbappe-devient-le-meilleur-buteur-de-lhistoire-des-bleus-et-efface-le-record-dolivier-giroud-70ea54cc-2b6f-11f1-b6d3-a26d21fbb514",
+  "https://www.dhnet.be/sports/football/coupe-du-monde/2026/06/16/coupe-du-monde-mbappe-egale-le-record-de-giroud-en-equipe-de-france-X7ZMKLGERBAC3ESQXE7ZDKMTAQ/"
+ ],
+ "caption": "Henry, Giroud ou Mbappé : le plus grand attaquant des Bleus ? ⚽👇\n#equipedefrance #henry #giroud #mbappe #debatfoot #football #foot #footballtiktok #pourtoi"
+}
