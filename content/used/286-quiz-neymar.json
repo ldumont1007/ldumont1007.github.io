@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "En 2011, il remporte la Copa Libertadores avec Santos, son club formateur.",
+  "Aux JO 2016 à domicile, c'est lui qui marque le tir au but décisif en finale contre l'Allemagne.",
+  "En 2017, Paris paie 222 M€ pour le recruter : le transfert le plus cher de l'histoire."
+ ],
+ "answer": {
+  "first": "Neymar",
+  "last": "Jr",
+  "note": "Meilleur buteur de l'histoire du Brésil : il dépasse Pelé en 2023."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.goal.com/fr/listes/13-faits-amusants-au-sujet-de-neymar/blt5e43b883c57906e8",
+  "https://www.aljazeera.com/sports/2023/9/9/i-have-no-words-neymar-breaks-peles-brazil-goal-scoring-record",
+  "https://global.espn.com/football/story/_/id/38356889/neymar-overtakes-pele-become-brazil-all-men-record-scorer"
+ ],
+ "caption": "Une star passée par la Ligue 1. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #bresil #football #foot #footballtiktok #pourtoi"
+}

@@ -1,0 +1,39 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · OM",
+  "title": "Le plus grand gardien de l'histoire de l'OM ?",
+  "sub": "Deux légendes. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Fabien Barthez",
+   "short": "BARTHEZ",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "Champion d'Europe avec l'OM en 1993, à seulement 21 ans.",
+    "Champion du monde 1998 avec les Bleus."
+   ]
+  },
+  {
+   "name": "Steve Mandanda",
+   "short": "MANDANDA",
+   "color": "teal",
+   "sub": " ",
+   "facts": [
+    "613 matchs officiels : record absolu de l'histoire du club.",
+    "Champion de France 2010 avec l'OM."
+   ]
+  }
+ ],
+ "end_sub": "Barthez ou Mandanda ? Réponds en commentaire.",
+ "end_note": "Un autre nom mérite sa place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://le10sport.com/football/ligue1/om/om-les-5-meilleurs-gardiens-de-lhistoire-de-lom-607074",
+  "https://www.fotmob.com/fi/news/196p63lrzty7g13mh2gd5v31w5/Marseille-legend-Mandanda-departs-after-record-613-games-for-Ligue-1-giants",
+  "https://sportsmax.tv/football/international/item/102088-marseille-legend-mandanda-departs-after-record-613-games-for-ligue-1-giants"
+ ],
+ "caption": "Barthez ou Mandanda : le vrai boss des cages de l'OM ? 🧤👇\n#om #olympiquedemarseille #barthez #mandanda #debatfoot #football #foot #footballtiktok #pourtoi"
+}

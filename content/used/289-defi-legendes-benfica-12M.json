@@ -1,0 +1,22 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de Benfica",
+ "tiers": [
+  {"price": 6, "names": ["Eusébio", "Rui Costa", "Di María"]},
+  {"price": 4, "names": ["Simão", "Aimar", "Luisão"]},
+  {"price": 2, "names": ["Cardozo", "Nuno Gomes", "Rúben Dias"]}
+ ],
+ "subs": {"Eusébio": "Ballon d'Or 1965"},
+ "trap": ["Eusébio", "Rui Costa"],
+ "pick": ["Simão", "Aimar", "Luisão"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Di María · Luisão · Cardozo",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.uefa.com/news-media/news/0211-0f8a3595deed-623db3851589-1000--eusebio-da-silva-ferreira-1942-2014/",
+  "https://www.slbenfica.pt/en-us/agora/media-list/videos/2024/12/27/clube-benfica-eusebio-atribuicao-bola-de-ouro-59-anos-efemeride"
+ ],
+ "caption": "12M pour 3 légendes de Benfica. Eusébio ou Di María, tu casses la tirelire ? 👇\n#benfica #eusebio #dimaria #ruicosta #defifoot #football #foot #footballtiktok #pourtoi"
+}
