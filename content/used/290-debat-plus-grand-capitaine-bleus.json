@@ -1,0 +1,39 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · ÉQUIPE DE FRANCE",
+  "title": "Le plus grand capitaine de l'histoire des Bleus ?",
+  "sub": "Deux brassards. Deux étoiles. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Didier Deschamps",
+   "short": "DESCHAMPS",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "Capitaine des champions du monde 1998 et des champions d'Europe 2000.",
+    "54 matchs avec le brassard en Bleu."
+   ]
+  },
+  {
+   "name": "Hugo Lloris",
+   "short": "LLORIS",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "Capitaine des champions du monde 2018 et de la Ligue des nations 2021.",
+    "121 matchs avec le brassard : record absolu chez les Bleus."
+   ]
+  }
+ ],
+ "end_sub": "Deschamps ou Lloris ? Réponds en commentaire.",
+ "end_note": "Un autre capitaine mérite sa place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.fff.fr/article/9254-lloris-tire-sa-reverence.html",
+  "https://global.espn.com/soccer/story/_/id/37635382/france-captain-hugo-lloris-announces-retirement-international-football",
+  "https://www.uefa.com/uefaeuro/history/news/0253-0d7cb567b9a0-e1f1cc682776-1000--didier-deschamps"
+ ],
+ "caption": "Deschamps ou Lloris : le plus grand capitaine des Bleus ? 🇫🇷👇\n#equipedefrance #deschamps #lloris #lesbleus #debatfoot #football #foot #footballtiktok #pourtoi"
+}

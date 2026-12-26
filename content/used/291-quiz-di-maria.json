@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Aux JO 2008 à Pékin, il marque le seul but de la finale contre le Nigeria.",
+  "En 2014, Manchester United paie 59,7 M£ pour lui : record britannique à l'époque.",
+  "Sept saisons au PSG, puis il marque en finale de la Coupe du monde 2022."
+ ],
+ "answer": {
+  "first": "Ángel",
+  "last": "Di María",
+  "note": "Buteur en finale des JO 2008, de la Copa América 2021 et du Mondial 2022."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://fourfourtwo.com/news/on-this-day-2014-angel-di-maria-completes-british-record-pound597m-move-to-man-utd-1661428810000",
+  "https://en.psg.fr/teams/first-team/content/di-marias-seven-historic-seasons-2021-2022-di-maria-tribute",
+  "https://www.ligue1.com/articles/other-competitions/2021/07/11/messi-psg-s-di-maria-we-will-never-forget-this"
+ ],
+ "caption": "Il a marqué dans les plus grandes finales. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #argentine #football #foot #footballtiktok #pourtoi"
+}

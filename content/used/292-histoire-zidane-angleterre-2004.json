@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "90+3'",
+  "big_color": "gold",
+  "title": "France-Angleterre 2004 : le soir où Zidane a tout renversé dans le temps additionnel",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "13 JUIN 2004 · LISBONNE",
+   "big": "0-1",
+   "body": "Euro 2004, premier match. Lampard ouvre le score de la tête à la 38e sur un coup franc de Beckham.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "73E MINUTE",
+   "big": "ARRÊTÉ",
+   "body": "Penalty pour l'Angleterre. Beckham s'élance… et Barthez le sort. Les Bleus sont encore en vie.",
+   "color": "teal",
+   "size": 80
+  },
+  {
+   "tag": "90E +1",
+   "big": "1-1",
+   "body": "Coup franc pour la France. Zidane enroule, David James est battu. Égalisation.",
+   "color": "blue",
+   "size": 95
+  },
+  {
+   "tag": "90E +3",
+   "big": "2-1",
+   "body": "James fauche Henry dans la surface. Zidane transforme le penalty. Deux buts en deux minutes, match renversé.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "Le plus gros retournement des Bleus ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefaeuro/history/news/025c-0f1723b8625e-3eecc479aa0c-1000--euro-classics-france-v-england/",
+  "https://www.upi.com/Sports_News/2004/06/13/SOC-France-2-England-1/91521087171008/",
+  "https://www.irishtimes.com/news/england-stunned-by-zidane-s-late-brace-1.982193"
+ ],
+ "caption": "Menés 1-0 à la 90e contre l'Angleterre… puis Zidane arrive 🤯👇\n#zidane #equipedefrance #euro2004 #angleterre #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

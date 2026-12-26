@@ -1,0 +1,22 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de Valence",
+ "tiers": [
+  {"price": 6, "names": ["Villa", "Mendieta", "Silva"]},
+  {"price": 4, "names": ["Ayala", "Cañizares", "Mata"]},
+  {"price": 2, "names": ["Albelda", "Baraja", "Vicente"]}
+ ],
+ "subs": {"Mendieta": "2 finales de C1"},
+ "trap": ["Villa", "Silva"],
+ "pick": ["Ayala", "Cañizares", "Mata"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Mendieta · Ayala · Albelda",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.valenciacf.com/en-on-a-day-like-today-an-agonising-penalty-shootout-denies-vcf-champions-league-glory-2020-05-23",
+  "https://www.uefa.com/uefachampionsleague/news/0252-0e91973f33fe-cde3468fcb08-1000--club-facts-valencia"
+ ],
+ "caption": "12M pour 3 légendes de Valence. Villa ou Silva, tu casses la tirelire ? 👇\n#valence #valenciacf #davidvilla #davidsilva #defifoot #football #foot #footballtiktok #pourtoi"
+}
