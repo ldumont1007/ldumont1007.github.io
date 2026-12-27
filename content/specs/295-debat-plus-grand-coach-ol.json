@@ -1,0 +1,49 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · OLYMPIQUE LYONNAIS",
+  "title": "Le plus grand coach de l'histoire de l'OL ?",
+  "sub": "7 titres d'affilée. 3 coachs en lice. Un seul vote."
+ },
+ "candidates": [
+  {
+   "name": "Paul Le Guen",
+   "short": "LE GUEN",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "3 titres de champion de suite : 2003, 2004 et 2005.",
+    "Il prend la suite de Santini, champion en 2002."
+   ]
+  },
+  {
+   "name": "Gérard Houllier",
+   "short": "HOULLIER",
+   "color": "red",
+   "sub": " ",
+   "facts": [
+    "2 titres de champion : 2006 et 2007.",
+    "Il maintient la machine lyonnaise tout en haut."
+   ]
+  },
+  {
+   "name": "Alain Perrin",
+   "short": "PERRIN",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "Champion 2008 et vainqueur de la Coupe de France contre le PSG (1-0, Govou en prolongation).",
+    "Le premier doublé de l'histoire de l'OL."
+   ]
+  }
+ ],
+ "end_sub": "Le Guen, Houllier ou Perrin ? Réponds en commentaire.",
+ "end_note": "Et Santini, le tout premier titre en 2002 ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.ligue1.com/fr/articles/l1_article_323-historique-les-entraineurs-de-l-ol-en-ligue-1",
+  "https://www.uefa.com/news-media/news/01cd-0e6f6bf49b4f-d3a5b2a92417-1000--govou-goal-seals-lyon-double",
+  "https://www.ligue1.com/Articles/Other-Competitions/2024/05/25/2008-cdf-final-ol-beat-psg-with-late-govou-winner"
+ ],
+ "caption": "Le Guen, Houllier ou Perrin : le plus grand coach de l'OL ? 🦁👇\n#ol #olympiquelyonnais #lyon #ligue1 #debatfoot #football #foot #footballtiktok #pourtoi"
+}

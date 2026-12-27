@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Formé à Talleres, il explose à Huracán puis file en Serie A, à Palerme.",
+  "Été 2011 : il coûte 42 M€, record du foot français à l'époque (plus que les 33,5 M€ d'Anelka).",
+  "7 saisons au PSG, 5 titres de champion, et un surnom : « El Flaco »."
+ ],
+ "answer": {
+  "first": "Javier",
+  "last": "Pastore",
+  "note": "Recrue record de l'été 2011 : 269 matchs et 45 buts avec le PSG."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefaeuropaleague/news/01f4-0e791ee63219-7441185aacad-1000--psg-complete-record-breaking-pastore-transfer",
+  "https://en.wikipedia.org/wiki/Javier_Pastore",
+  "https://www.foxsports.com/stories/soccer/psg-outguns-chelsea-for-pastore"
+ ],
+ "caption": "Un génie des débuts du PSG version Qatar. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #psg #ligue1 #football #foot #footballtiktok #pourtoi"
+}

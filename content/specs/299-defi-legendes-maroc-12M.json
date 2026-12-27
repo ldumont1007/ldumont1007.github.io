@@ -1,0 +1,54 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes du Maroc",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Hakimi",
+    "Hadji",
+    "Ziyech"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Bounou",
+    "Amrabat",
+    "Benatia"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "En-Nesyri",
+    "Chamakh",
+    "Boussoufa"
+   ]
+  }
+ ],
+ "subs": {
+  "Hadji": "BO africain 1998",
+  "En-Nesyri": "Mondial 2022"
+ },
+ "trap": [
+  "Hakimi",
+  "Ziyech"
+ ],
+ "pick": [
+  "Bounou",
+  "Amrabat",
+  "Benatia"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Hakimi · Bounou · En-Nesyri",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.goal.com/fr/news/maroc-portugal-1-0-exploit-historique-maroc-premiere-equipe-africaine-qualifiee-demi-finales-coupe-du-monde/blte5fa7c3c4f8a6f6b",
+  "https://rsssf.org/miscellaneous/afrpoy98.html",
+  "https://www.fff.fr/article/8786-zoom-sur-le-maroc.html"
+ ],
+ "caption": "12M pour 3 légendes du Maroc. Hakimi ou Hadji, tu casses la tirelire ? 🇲🇦👇\n#maroc #hakimi #atlaslions #coupedumonde #defifoot #football #foot #footballtiktok #pourtoi"
+}

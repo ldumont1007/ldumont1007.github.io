@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "2 BUTS",
+  "big_color": "gold",
+  "title": "142 sélections, 2 buts… marqués le même soir, en demi-finale de Coupe du monde",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "8 JUILLET 1998 · STADE DE FRANCE",
+   "big": "0-1",
+   "body": "Demi-finale France-Croatie. 46e minute : Šuker ouvre le score. Thuram, resté en retrait, l'a couvert : pas de hors-jeu.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "47E MINUTE",
+   "big": "1-1",
+   "body": "Une minute plus tard, le même Thuram monte, récupère le ballon et égalise. Son tout premier but en Bleu.",
+   "color": "blue",
+   "size": 95
+  },
+  {
+   "tag": "70E MINUTE",
+   "big": "2-1",
+   "body": "Il remet ça du gauche. Puis le doigt sur le menton, l'air pensif : la célébration devient culte.",
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "ET APRÈS ?",
+   "big": "JAMAIS",
+   "body": "Les Bleus filent en finale (Blanc expulsé, il la ratera). Thuram ne marquera plus jamais en 142 sélections.",
+   "color": "teal",
+   "size": 85
+  }
+ ],
+ "end_title": "Le match le plus fou de France 98 ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://inside.fifa.com/en/news/worldcupathome-titanic-thuram-sinks-croatia-3072150",
+  "https://inside.fifa.com/fr/news/un-miracle-nomme-thuram-ecarte-la-croatie",
+  "https://www.fff.fr/equipe-nationale/joueur/8540-thuram-lilian/fiche.html"
+ ],
+ "caption": "142 matchs en Bleu, 2 buts… et il les a mis le même soir 🤯👇\n#thuram #france98 #equipedefrance #croatie #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}
