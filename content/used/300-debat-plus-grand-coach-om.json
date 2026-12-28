@@ -1,0 +1,51 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · OLYMPIQUE DE MARSEILLE",
+  "title": "Le plus grand coach de l'histoire de l'OM ?",
+  "sub": "Une C1, un titre attendu 18 ans, un Vélodrome en feu. Tu votes qui ?"
+ },
+ "candidates": [
+  {
+   "name": "Raymond Goethals",
+   "short": "GOETHALS",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "26 mai 1993 à Munich : 1-0 contre le Milan, tête de Boli. L'OM champion d'Europe.",
+    "Déjà sur le banc lors de la finale perdue en 1991 contre l'Étoile Rouge."
+   ]
+  },
+  {
+   "name": "Didier Deschamps",
+   "short": "DESCHAMPS",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "2010 : le premier titre de champion de l'OM depuis 1992, 18 ans d'attente.",
+    "Et 3 Coupes de la Ligue de suite : 2010, 2011 et 2012."
+   ]
+  },
+  {
+   "name": "Marcelo Bielsa",
+   "short": "BIELSA",
+   "color": "teal",
+   "sub": " ",
+   "facts": [
+    "2014-15 : l'OM en tête de la 7e à la 19e journée, 76 buts marqués.",
+    "Zéro trophée, 4e au final… mais un coach devenu culte au Vélodrome."
+   ]
+  }
+ ],
+ "end_sub": "Goethals, Deschamps ou Bielsa ? Réponds en commentaire.",
+ "end_note": "Et De Zerbi, il mérite sa place ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.uefa.com/news-media/news/01a4-0f84605fca11-3dc330ff3f3b-1000--the-magician-remembered",
+  "https://www.lavenir.net/cnt/dmf20200526_01477769",
+  "https://www.uefa.com/news-media/news/01e5-0e74779dbcfa-0314a090c23e-1000--deschamps-lauded-as-om-rejoice/",
+  "https://en.wikipedia.org/wiki/Didier_Deschamps",
+  "https://en.wikipedia.org/wiki/2014%E2%80%9315_Olympique_de_Marseille_season"
+ ],
+ "caption": "Goethals, Deschamps ou Bielsa : le plus grand coach de l'OM ? 🔵⚪👇\n#om #olympiquedemarseille #marseille #ligue1 #debatfoot #football #foot #footballtiktok #pourtoi"
+}

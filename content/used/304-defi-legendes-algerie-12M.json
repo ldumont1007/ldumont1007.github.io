@@ -1,0 +1,27 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes de l'Algérie",
+ "tiers": [
+  {"price": 6, "names": ["Mahrez", "Madjer", "Belloumi"]},
+  {"price": 4, "names": ["Bennacer", "Feghouli", "Slimani"]},
+  {"price": 2, "names": ["M'Bolhi", "Bougherra", "Ghoulam"]}
+ ],
+ "subs": {
+  "Madjer": "C1 1987 avec Porto",
+  "Bennacer": "MVP CAN 2019"
+ },
+ "trap": ["Mahrez", "Madjer"],
+ "pick": ["Bennacer", "Feghouli", "Slimani"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Mahrez · Slimani · M'Bolhi",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://uefa.com/uefachampionsleague/news/021f-0e8fdb967775-761b0eca2869-1000--legendary-moments-madjer-s-back-heel",
+  "https://inside.fifa.com/fr/news/mai-1987-madjer-envoie-porto-dans-legende-1640451",
+  "https://www.maxifoot.fr/football/article-40777.htm",
+  "https://en.wikipedia.org/wiki/Lakhdar_Belloumi"
+ ],
+ "caption": "12M pour 3 légendes de l'Algérie. Mahrez ou Madjer, tu casses la tirelire ? 🇩🇿👇\n#algerie #mahrez #fennecs #can #defifoot #football #foot #footballtiktok #pourtoi"
+}

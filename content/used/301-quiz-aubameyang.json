@@ -1,0 +1,27 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né à Laval en 1989, formé au Milan AC, prêté à Dijon, Lille puis Monaco sans vraiment percer.",
+  "Révélé à Saint-Étienne, il finit meilleur buteur de Bundesliga 2016-17 : 31 buts, un de plus que Lewandowski.",
+  "Ballon d'Or africain 2015, capitaine du Gabon, passé par Arsenal et le Barça… et revenu à l'OM en 2025."
+ ],
+ "answer": {
+  "first": "Pierre-Emerick",
+  "last": "Aubameyang",
+  "note": "Masques de super-héros et saltos : un des buteurs les plus fun de sa génération."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://www.bundesliga.com/en/news/Bundesliga/pierre-emerick-aubameyang-10-things-on-the-bvb-borussia-dortmund-and-gabon-star-466372.jsp",
+  "https://inside.fifa.com/fr/news/aubameyang-toute-une-terre-derriere-une-panthere-2907734",
+  "https://www.beinsports.com/fr-fr/football/mercato-football_mercato/articles/mercato-l-om-officialise-le-retour-de-pierre-emerick-aubameyang-2025-07-31",
+  "https://en.wikipedia.org/wiki/Pierre-Emerick_Aubameyang"
+ ],
+ "caption": "Un buteur passé par la Ligue 1 et la Bundesliga. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #bundesliga #football #foot #footballtiktok #pourtoi"
+}
