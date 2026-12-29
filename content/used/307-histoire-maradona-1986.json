@@ -1,0 +1,50 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "4 MIN",
+  "big_color": "gold",
+  "title": "Le but le plus honteux et le plus beau de l'histoire, par le même joueur",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "22 JUIN 1986 · MEXICO",
+   "big": "QUART",
+   "body": "Quart de finale du Mondial au stade Azteca : Argentine – Angleterre. 0-0 à la mi-temps.",
+   "color": "blue",
+   "size": 95
+  },
+  {
+   "tag": "51E MINUTE",
+   "big": "LA MAIN",
+   "body": "Maradona saute face au gardien Shilton et pousse le ballon… de la main. But accordé. Lui parlera de « la main de Dieu ».",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "4 MINUTES PLUS TARD",
+   "big": "SOLO",
+   "body": "Parti de son camp, il efface Beardsley, Reid, Butcher, Fenwick puis Shilton. Élu « but du siècle » en 2002 lors d'un vote FIFA.",
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "ET APRÈS ?",
+   "big": "CHAMPION",
+   "body": "Lineker réduit l'écart (2-1). L'Argentine sort ensuite la Belgique, puis bat la RFA en finale (3-2). Maradona soulève la Coupe.",
+   "color": "teal",
+   "size": 80
+  }
+ ],
+ "end_title": "Maradona ou Messi : le plus grand de l'histoire ?",
+ "end_sub": "Un nom en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)",
+  "https://inside.fifa.com/fr/news/trente-ans-apres-le-but-du-siecle-2802748",
+  "https://www.uefa.com/uefaeuro/history/news/0253-0d818e7ae229-235c7915f403-1000--30-years-on-maradonas-hand-of-god/",
+  "https://global.espn.com/football/story/_/id/37450780/argentina-legend-diego-maradona-scores-two-historic-goals-1986"
+ ],
+ "caption": "Main de Dieu puis but du siècle : les 4 minutes folles de Maradona 🤯👇\n#maradona #coupedumonde #argentine #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

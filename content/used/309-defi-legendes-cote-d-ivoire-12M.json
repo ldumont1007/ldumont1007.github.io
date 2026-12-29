@@ -1,0 +1,54 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes ivoiriennes",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Drogba",
+    "Yaya Touré",
+    "Kolo Touré"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "Gervinho",
+    "Kalou",
+    "Kessié"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Haller",
+    "Zokora",
+    "Eboué"
+   ]
+  }
+ ],
+ "subs": {
+  "Haller": "héros CAN 2024"
+ },
+ "trap": [
+  "Drogba",
+  "Yaya Touré"
+ ],
+ "pick": [
+  "Gervinho",
+  "Kalou",
+  "Kessié"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Drogba · Kessié · Haller",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.aljazeera.com/sports/2015/1/8/four-times-the-best",
+  "https://www.uefa.com/uefachampionsleague/news/0211-0e885e8ccd8b-55326a1fefe0-1000--toure-named-best-in-africa-for-third-time-in-a-row",
+  "https://www.africanews.com/2024/02/12/ivory-coast-rallies-to-beat-nigeria-2-1-and-win-africa-cup-of-nations/",
+  "https://www.beinsports.com/en-us/soccer/africa-cup-of-nations/articles/sebastien-haller-scores-late-winner-as-hosts-ivory-coast-crowned-afcon-champions-2024-02-11"
+ ],
+ "caption": "12M pour 3 légendes ivoiriennes. Drogba ou Yaya, tu casses la tirelire ? 🇨🇮👇\n#cotedivoire #drogba #elephants #can #defifoot #football #foot #footballtiktok #pourtoi"
+}

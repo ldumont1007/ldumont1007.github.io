@@ -1,0 +1,50 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · AS MONACO",
+  "title": "Le plus grand coach de l'histoire de Monaco ?",
+  "sub": "Un futur boss d'Arsenal, un futur champion du monde et le coach du Monaco de 2017. Tu votes qui ?"
+ },
+ "candidates": [
+  {
+   "name": "Arsène Wenger",
+   "short": "WENGER",
+   "color": "red",
+   "sub": " ",
+   "facts": [
+    "Arrivé en 1987 : champion de France dès sa 1re saison, en 1988.",
+    "Coupe de France 1991, puis une demi-finale de C1 en 1994."
+   ]
+  },
+  {
+   "name": "Didier Deschamps",
+   "short": "DESCHAMPS",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "Coupe de la Ligue 2003 pour sa 2e saison sur le banc.",
+    "2004 : finale de C1 après avoir sorti le Real et Chelsea (perdue 3-0 contre Porto)."
+   ]
+  },
+  {
+   "name": "Leonardo Jardim",
+   "short": "JARDIM",
+   "color": "teal",
+   "sub": " ",
+   "facts": [
+    "2017 : champion de France avec 107 buts marqués en Ligue 1.",
+    "La même saison : demi-finale de C1 après avoir éliminé City et Dortmund."
+   ]
+  }
+ ],
+ "end_sub": "Wenger, Deschamps ou Jardim ? Réponds en commentaire.",
+ "end_note": "Et Thierry Henry, on en parle ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.asmonaco.com/en/news/rrranniversary-unique-coaches",
+  "https://www.uefa.com/uefachampionsleague/news/0238-0e96d0f39f85-be700a587e94-1000--leonardo-jardim-why-monaco-s-coach-is-hot-property",
+  "https://fourfourtwo.com/news/jardim-delight-monacos-ligue-1-title-win-against-odds",
+  "https://www.goal.com/fr/listes/10-dates-cles-de-lere-jardim-a-monaco/1miqjfi9dhjgb16qyxpmu0i3ql"
+ ],
+ "caption": "Wenger, Deschamps ou Jardim : le plus grand coach de Monaco ? 🔴⚪👇\n#asmonaco #monaco #ligue1 #wenger #debatfoot #football #foot #footballtiktok #pourtoi"
+}

@@ -1,0 +1,27 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né dans le Var en 1985, formé à Saint-Étienne. En Bleu : 12 sélections et 3 buts entre 2008 et 2013.",
+  "Passé par Lyon et l'OM (20 buts en L1 en 2016-17), il finit meilleur buteur du championnat turc : 29 buts.",
+  "Meilleur buteur et meilleur joueur de la Ligue des champions d'Asie 2019. Sa célébration : la panthère."
+ ],
+ "answer": {
+  "first": "Bafétimbi",
+  "last": "Gomis",
+  "note": "95 buts avec Lyon, champion d'Asie avec Al-Hilal : une carrière de vrai globe-trotter."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Baf%C3%A9timbi_Gomis",
+  "https://inside.fifa.com/fr/news/gomis-heros-continental-et-atout-mondial-d-al-hilal",
+  "https://www.fff.fr/equipe-nationale/joueur/8755-gomis-bafetimbi/fiche.html",
+  "https://en.wikipedia.org/wiki/2017%E2%80%9318_S%C3%BCper_Lig"
+ ],
+ "caption": "Un buteur passé par l'OM, l'OL et l'Asie. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #om #football #foot #footballtiktok #pourtoi"
+}
