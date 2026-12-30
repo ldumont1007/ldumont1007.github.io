@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Né en 1977 dans les Hauts-de-Seine, lancé chez les pros à Caen. Il finit sa carrière en Australie.",
+  "Défenseur de l'OM de 1997 à 2001. En Bleu : 84 sélections et une finale de Coupe du monde en 2006.",
+  "Double champion d'Angleterre avec Chelsea, puis capitaine d'Arsenal… avant de signer à Tottenham."
+ ],
+ "answer": {
+  "first": "William",
+  "last": "Gallas",
+  "note": "C'est aussi lui qui marque contre l'Irlande en 2009, juste après la main de Henry."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/William_Gallas",
+  "https://www.fff.fr/equipe-nationale/joueur/8550-gallas-william/fiche.html",
+  "https://www.skysports.com/football/news/11661/9518866/former-chelsea-arsenal-and-tottenham-defender-william-gallas-retires-from-football"
+ ],
+ "caption": "Un défenseur passé par l'OM et 3 clubs de Londres. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #premierleague #equipedefrance #football #foot #footballtiktok #pourtoi"
+}

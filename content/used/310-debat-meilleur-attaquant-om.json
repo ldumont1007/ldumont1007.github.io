@@ -1,0 +1,52 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · OLYMPIQUE DE MARSEILLE",
+  "title": "Le plus grand attaquant de l'histoire de l'OM ?",
+  "sub": "Un Ballon d'Or, un record jamais battu et une seule saison de légende. Tu votes qui ?"
+ },
+ "candidates": [
+  {
+   "name": "Jean-Pierre Papin",
+   "short": "PAPIN",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "1986-1992 : 134 buts en D1 et 5 titres de meilleur buteur d'affilée.",
+    "4 titres de champion et le Ballon d'Or 1991 avec l'OM."
+   ]
+  },
+  {
+   "name": "Josip Skoblar",
+   "short": "SKOBLAR",
+   "color": "gold",
+   "sub": " ",
+   "facts": [
+    "44 buts en D1 en 1970-71 : record du championnat, jamais battu.",
+    "Soulier d'or européen 1971, champion en 1971 et 1972."
+   ]
+  },
+  {
+   "name": "Didier Drogba",
+   "short": "DROGBA",
+   "color": "orange",
+   "sub": " ",
+   "facts": [
+    "Une seule saison, 2003-04 : 19 buts en L1, 32 toutes compétitions.",
+    "Il porte l'OM jusqu'en finale de Coupe UEFA (perdue 2-0 contre Valence)."
+   ]
+  }
+ ],
+ "end_sub": "Papin, Skoblar ou Drogba ? Réponds en commentaire.",
+ "end_note": "Et Gignac, on en parle ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jean-Pierre_Papin",
+  "https://www.ligue1.com/Articles/NEWS/2020/03/27/legend-jean-pierre-papin",
+  "https://www.guinnessworldrecords.com/world-records/478193-most-goals-scored-by-a-player-in-a-single-season-of-french-top-flight-football",
+  "https://en.wikipedia.org/wiki/Josip_Skoblar",
+  "https://en.wikipedia.org/wiki/2003%E2%80%9304_Olympique_de_Marseille_season",
+  "https://www.goal.com/en/news/the-season-at-olympique-marseille-that-changed-chelsea/bltacdf8962b6387ed6"
+ ],
+ "caption": "Papin, Skoblar ou Drogba : le plus grand attaquant de l'OM ? 🔵⚪👇\n#om #olympiquedemarseille #ligue1 #papin #drogba #debatfoot #football #foot #footballtiktok #pourtoi"
+}

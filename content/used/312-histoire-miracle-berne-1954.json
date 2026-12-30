@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "8-3",
+  "big_color": "red",
+  "title": "Écrasée en poules, elle retrouve le même adversaire en finale du Mondial",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "1950-1954",
+   "big": "INVINCIBLE",
+   "body": "La Hongrie de Puskás ne perd plus : plus de 30 matchs sans défaite en 4 ans. Au Mondial 1954, elle écrase la RFA 8-3 en poules.",
+   "color": "red",
+   "size": 80
+  },
+  {
+   "tag": "4 JUILLET 1954 · BERNE",
+   "big": "2-0",
+   "body": "Les deux équipes se retrouvent en finale, sous une pluie battante. Puskás marque à la 6e, Czibor à la 8e. Tout le monde pense que c'est plié.",
+   "color": "blue",
+   "size": 95
+  },
+  {
+   "tag": "LA REMONTADA",
+   "big": "3-2",
+   "body": "Morlock réduit l'écart à la 10e, Rahn égalise vers la 18e… puis donne l'avantage à la RFA à 6 minutes de la fin.",
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "ET APRÈS ?",
+   "big": "MIRACLE",
+   "body": "Puskás croit égaliser, mais le but est refusé pour hors-jeu. La RFA est championne du monde pour la 1re fois : c'est « le miracle de Berne ».",
+   "color": "teal",
+   "size": 85
+  }
+ ],
+ "end_title": "Le plus gros hold-up de l'histoire du Mondial ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final",
+  "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-the-miracle-of-bern-in-1954-1.3486836",
+  "https://www.uefa.com/news/019c-0e6adb9ff358-3ec24ef14d01-1000--1954-hungary-reach-their-peak/"
+ ],
+ "caption": "Battue 8-3 en poules, l'Allemagne retrouve la Hongrie en finale 🤯👇\n#coupedumonde #histoiredufoot #puskas #allemagne #football #foot #footballtiktok #pourtoi"
+}
