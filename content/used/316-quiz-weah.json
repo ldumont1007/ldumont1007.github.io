@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Arrivé en Ligue 1 en 1988, recruté par Arsène Wenger. Il gagne la Coupe de France 1991 en battant l'OM en finale.",
+  "Champion de France 1994, puis meilleur buteur de la Ligue des champions 1994-95 avec 7 buts sous le maillot du PSG.",
+  "Ballon d'Or 1995 après son transfert à l'AC Milan : le premier Africain de l'histoire à le gagner."
+ ],
+ "answer": {
+  "first": "George",
+  "last": "Weah",
+  "note": "Il reste à ce jour le seul Ballon d'Or africain."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/George_Weah",
+  "https://www.acmilan.com/en/club/hall-of-fame/players/weah",
+  "https://www.besoccer.com/new/george-weah-the-only-african-winner-of-the-ballon-d-or-945044"
+ ],
+ "caption": "Monaco, Paris, Milan… et une première historique. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #legendefoot #football #foot #footballtiktok #pourtoi"
+}

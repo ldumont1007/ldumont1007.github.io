@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "4-3",
+  "big_color": "gold",
+  "title": "France-Argentine 2018 : le match le plus fou du Mondial des Bleus",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "30 JUIN 2018 · KAZAN",
+   "big": "1-0",
+   "body": "8e de finale contre l'Argentine de Messi. Griezmann ouvre le score sur penalty à la 13e minute.",
+   "color": "teal",
+   "size": 95
+  },
+  {
+   "tag": "41e ET 48e MINUTE",
+   "big": "1-2",
+   "body": "Di María égalise, puis Mercado donne l'avantage à l'Argentine juste après la pause. Ça sent le piège.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "57e MINUTE",
+   "big": "2-2",
+   "body": "Pavard, latéral droit, reprend de volée de l'extérieur du pied. Son 1er but en Bleu, élu plus beau but du Mondial.",
+   "color": "blue",
+   "size": 95
+  },
+  {
+   "tag": "64e ET 68e MINUTE",
+   "big": "4-2",
+   "body": "Mbappé, 19 ans, marque 2 fois en 4 minutes : plus jeune doublé en match à élimination depuis Pelé (1958). Agüero réduit à 4-3.",
+   "color": "gold",
+   "size": 95
+  }
+ ],
+ "end_title": "Le plus beau match des Bleus en 2018 ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.maxifoot.fr/match/france-argentine-20180630.htm",
+  "https://inside.fifa.com/fr/news/worldcupathome-mbappe-enrhume-l-albiceleste",
+  "https://www.espn.com/soccer/match/_/gameId/498154"
+ ],
+ "caption": "Menés 1-2 par Messi et l'Argentine… puis 3 buts en 11 minutes 😱👇\n#equipedefrance #bleus #mbappe #pavard #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

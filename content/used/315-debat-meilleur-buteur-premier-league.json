@@ -1,0 +1,49 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · PREMIER LEAGUE",
+  "title": "Le plus grand buteur de l'histoire de la Premier League ?",
+  "sub": "Un seul choix, pas de triche."
+ },
+ "candidates": [
+  {
+   "name": "Thierry Henry",
+   "short": "HENRY",
+   "color": "red",
+   "sub": "Arsenal",
+   "facts": [
+    "175 buts en Premier League",
+    "4 Souliers d'or de meilleur buteur"
+   ]
+  },
+  {
+   "name": "Alan Shearer",
+   "short": "SHEARER",
+   "color": "blue",
+   "sub": "Blackburn, Newcastle",
+   "facts": [
+    "260 buts : le record absolu",
+    "3 Souliers d'or de meilleur buteur"
+   ]
+  },
+  {
+   "name": "Erling Haaland",
+   "short": "HAALAND",
+   "color": "teal",
+   "sub": "Manchester City",
+   "facts": [
+    "36 buts en 2022-23 : record sur une saison",
+    "Déjà 3 Souliers d'or"
+   ]
+  }
+ ],
+ "end_sub": "Henry, Shearer ou Haaland ?",
+ "end_note": "Vote en commentaire.",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.premierleague.com/en/news/1206108/premier-league-golden-boot-award-winners",
+  "https://www.nbcsports.com/soccer/news/premier-league-all-time-goals-leaders-scoring-records-stats-100-goals-top-50",
+  "https://www.premierleague.com/en/news/4437199"
+ ],
+ "caption": "Henry, Shearer ou Haaland : qui est le vrai roi de la Premier League ? 👑👇\n#premierleague #thierryhenry #haaland #shearer #debatfoot #football #foot #footballtiktok #pourtoi"
+}

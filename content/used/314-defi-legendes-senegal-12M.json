@@ -1,0 +1,29 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Légendes du Sénégal",
+ "tiers": [
+  {"price": 6, "names": ["Mané", "Koulibaly", "El Hadji Diouf"]},
+  {"price": 4, "names": ["É. Mendy", "Idrissa Gueye", "Bouba Diop"]},
+  {"price": 2, "names": ["Fadiga", "Henri Camara", "Aliou Cissé"]}
+ ],
+ "subs": {
+  "Mané": "Tir au but CAN 2022",
+  "É. Mendy": "C1 2021 + CAN",
+  "Bouba Diop": "But vs France 2002",
+  "Henri Camara": "But en or 2002"
+ },
+ "trap": ["Mané", "Koulibaly"],
+ "pick": ["É. Mendy", "Idrissa Gueye", "Bouba Diop"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Mané · Idrissa Gueye · Henri Camara",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.espn.co.uk/football/story/_/id/37394963/when-senegal-soared-2002",
+  "https://inside.fifa.com/news/diouf-interview-senegal-france-2002-fifa-world-cup",
+  "https://www.chelseafc.com/en/news/2022/02/06/internationals--mendy-the-shoot-out-hero-in-cup-of-nations-final",
+  "https://en.wikipedia.org/wiki/%C3%89douard_Mendy"
+ ],
+ "caption": "12M pour 3 légendes du Sénégal. Mané ou Koulibaly, tu fais comment ? 🦁👇\n#senegal #lionsdelateranga #mane #koulibaly #defifoot #football #foot #footballtiktok #pourtoi"
+}
