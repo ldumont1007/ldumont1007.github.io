@@ -1,0 +1,49 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · MILIEUX",
+  "title": "Le meilleur milieu de terrain des 20 dernières années ?",
+  "sub": "Un seul choix, pas de triche."
+ },
+ "candidates": [
+  {
+   "name": "Xavi",
+   "short": "XAVI",
+   "color": "blue",
+   "sub": "Barcelone, Espagne",
+   "facts": [
+    "4 Ligues des champions avec le Barça",
+    "Champion du monde 2010 + 2 Euros"
+   ]
+  },
+  {
+   "name": "Andrés Iniesta",
+   "short": "INIESTA",
+   "color": "red",
+   "sub": "Barcelone, Espagne",
+   "facts": [
+    "Buteur en finale du Mondial 2010",
+    "4 Ligues des champions avec le Barça"
+   ]
+  },
+  {
+   "name": "Luka Modrić",
+   "short": "MODRIĆ",
+   "color": "gold",
+   "sub": "Real Madrid, Croatie",
+   "facts": [
+    "6 Ligues des champions avec le Real",
+    "Ballon d'Or 2018"
+   ]
+  }
+ ],
+ "end_sub": "Xavi, Iniesta ou Modrić ?",
+ "end_note": "Vote en commentaire.",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/news/0271-143eb8578b52-ef62f1a96d02-1000--players-with-most-champions-league-titles-benzema-carvajal-m/",
+  "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/special/modric-ballon-dor-2018",
+  "https://www.fourfourtwo.com/news/ballon-dor-2018-story-luka-modrics-magnificent-career"
+ ],
+ "caption": "Xavi, Iniesta ou Modrić : un seul peut être le meilleur milieu. Ton choix ? 🧠👇\n#xavi #iniesta #modric #laliga #debatfoot #football #foot #footballtiktok #pourtoi"
+}

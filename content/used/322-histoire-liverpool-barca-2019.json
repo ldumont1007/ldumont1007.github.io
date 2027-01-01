@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "4-0",
+  "big_color": "red",
+  "title": "Liverpool-Barça 2019 : la remontada que personne n'avait vue venir",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "DEMI-FINALE ALLER · CAMP NOU",
+   "big": "3-0",
+   "body": "Messi marque 2 fois, le Barça gagne 3-0. Au retour, Liverpool doit faire sans Salah ni Firmino, blessés.",
+   "color": "blue",
+   "size": 95
+  },
+  {
+   "tag": "MAI 2019 · ANFIELD · 7e MINUTE",
+   "big": "1-0",
+   "body": "Origi, titularisé à la place de Salah, ouvre le score. Il en faut encore 3.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "54e ET 56e MINUTE",
+   "big": "3-0",
+   "body": "Wijnaldum, entré à la pause, marque 2 fois en 2 minutes. 3-3 sur les deux matchs.",
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "79e MINUTE",
+   "big": "4-0",
+   "body": "Corner joué en une seconde par Alexander-Arnold pendant que le Barça se replace. Origi marque. Liverpool file en finale.",
+   "color": "teal",
+   "size": 95
+  }
+ ],
+ "end_title": "La plus grande remontada de l'histoire de la C1 ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/match/2027160--liverpool-vs-barcelona/postmatch/report/",
+  "https://www.skysports.com/football/news/11669/11713953/liverpool-4-0-barcelona-agg-4-3-liverpool-complete-stunning-comeback-to-reach-champions-league-final",
+  "https://www.liverpoolfc.com/news/first-team/349380-match-report-liverpool-barcelona-champions-league"
+ ],
+ "caption": "Menés 3-0, sans Salah ni Firmino… et pourtant Liverpool a renversé le Barça 😱👇\n#liverpool #barcelone #liguedeschampions #remontada #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

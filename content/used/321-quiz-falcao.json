@@ -1,0 +1,27 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Il joue son premier match pro à 13 ans, puis se révèle à River Plate en Argentine.",
+  "Record de buts sur une Ligue Europa (17) avec Porto. Un an après, il la regagne avec l'Atlético.",
+  "Arrivé à Monaco en 2013, il est le capitaine du titre de champion de France 2017. Surnom : El Tigre."
+ ],
+ "answer": {
+  "first": "Radamel",
+  "last": "Falcao",
+  "note": "Meilleur buteur de l'histoire de la Colombie."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Radamel_Falcao",
+  "https://www.uefa.com/news/newsid=1630637.html",
+  "https://en.wikipedia.org/wiki/2012_UEFA_Europa_League_final",
+  "https://inside.fifa.com/fr/news/falcao-et-les-secrets-de-la-methode-jardim-2908505"
+ ],
+ "caption": "Porto, Madrid, Monaco… et un record européen. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #ligue1 #legendefoot #football #foot #footballtiktok #pourtoi"
+}

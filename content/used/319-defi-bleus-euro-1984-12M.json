@@ -1,0 +1,28 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Les Bleus de l'Euro 84",
+ "tiers": [
+  {"price": 6, "names": ["Platini", "Giresse", "Tigana"]},
+  {"price": 4, "names": ["Fernández", "Bossis", "Amoros"]},
+  {"price": 2, "names": ["Bats", "Domergue", "Bellone"]}
+ ],
+ "subs": {
+  "Platini": "9 buts en 5 matchs",
+  "Domergue": "Doublé en demie",
+  "Bellone": "But en finale",
+  "Bats": "Gardien titulaire"
+ },
+ "trap": ["Platini", "Giresse"],
+ "pick": ["Fernández", "Bossis", "Amoros"],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Platini · Amoros · Domergue",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://www.fff.fr/article/2686-le-parcours-des-bleus-a-l-euro-1984.html",
+  "https://www.uefa.com/uefaeuro/history/news/0253-0d7bc6ae8332-462b43181bbe-1000--platini-shines-for-flamboyant-france/",
+  "https://www.fff.fr/article/1130-23-juin-1984-nuit-magique-au-velodrome.html"
+ ],
+ "caption": "12M pour 3 champions d'Europe 84. Platini ou le carré magique ? 🇫🇷👇\n#equipedefrance #euro1984 #platini #bleus #defifoot #football #foot #footballtiktok #pourtoi"
+}
