@@ -1,0 +1,26 @@
+{
+ "format": "quiz",
+ "cover": {
+  "tag": "QUIZ LÉGENDE",
+  "title": "Devine le joueur en 3 indices",
+  "sub": "Trouvé à l'indice 1 = vrai connaisseur.",
+  "note": "Pas de triche : la réponse est à la fin."
+ },
+ "clues": [
+  "Capitaine de Nancy, il marque le seul but de la finale de la Coupe de France 1978 contre Nice.",
+  "Champion de France 1981 avec Saint-Étienne, puis direction la Juventus en 1982.",
+  "Ballon d'Or 1983, 1984 et 1985. Et 9 buts à l'Euro 1984 gagné par les Bleus."
+ ],
+ "answer": {
+  "first": "Michel",
+  "last": "Platini",
+  "note": "9 buts en un seul Euro : record toujours pas battu."
+ },
+ "follow": "un nouveau quiz foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Michel_Platini",
+  "https://en.wikipedia.org/wiki/1978_Coupe_de_France_final",
+  "https://www.fff.fr/article/1030-13-mai-1978-coupe-a-coeur-et-dix-de-der.html"
+ ],
+ "caption": "Nancy, Sainté, Turin… et 3 trophées d'affilée. Trouvé à quel indice ? 🧠👇\n#quizfoot #devinelejoueur #bleus #legendefoot #football #foot #footballtiktok #pourtoi"
+}

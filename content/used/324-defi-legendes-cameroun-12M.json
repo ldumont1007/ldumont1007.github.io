@@ -1,0 +1,57 @@
+{
+ "format": "budget",
+ "budget": 12,
+ "title": "Lions Indomptables",
+ "tiers": [
+  {
+   "price": 6,
+   "names": [
+    "Eto'o",
+    "Milla",
+    "Rigobert Song"
+   ]
+  },
+  {
+   "price": 4,
+   "names": [
+    "N'Kono",
+    "Mboma",
+    "Geremi"
+   ]
+  },
+  {
+   "price": 2,
+   "names": [
+    "Aboubakar",
+    "Choupo-Moting",
+    "Onana"
+   ]
+  }
+ ],
+ "subs": {
+  "Eto'o": "18 buts en CAN",
+  "Milla": "4 buts en 1990",
+  "Mboma": "Or olympique",
+  "Aboubakar": "But vs Brésil 2022"
+ },
+ "trap": [
+  "Eto'o",
+  "Milla"
+ ],
+ "pick": [
+  "N'Kono",
+  "Mboma",
+  "Geremi"
+ ],
+ "pick_title": "Le trio pile à 12M",
+ "example": "Eto'o · Geremi · Aboubakar",
+ "end_sub": "Écris ton trio en commentaire",
+ "follow": "un nouveau défi foot chaque jour",
+ "sources": [
+  "https://africa.espn.com/espn/story/_/id/19662594/picking-cameroon-all-dream-xipicking-cameroon-all-dream-xi",
+  "https://inside.fifa.com/fr/news/behind-the-world-cup-record-roger-milla-2901386-2901413",
+  "https://global.espn.com/football/story/_/id/37634509/cameroon-give-world-cup-another-shock-beating-brazil",
+  "https://www.cafonline.com/afcon2025/news/the-totalenergies-caf-africa-cup-of-nations-greatest-goal-scorers-2025/"
+ ],
+ "caption": "12M pour 3 Lions Indomptables. Eto'o ou Milla, tu fais comment ? 🦁👇\n#cameroun #lionsindomptables #etoo #milla #defifoot #football #foot #footballtiktok #pourtoi"
+}

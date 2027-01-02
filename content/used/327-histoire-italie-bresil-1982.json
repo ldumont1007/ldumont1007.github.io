@@ -1,0 +1,49 @@
+{
+ "format": "story",
+ "cover": {
+  "tag": "HISTOIRE DU FOOT",
+  "big": "3-2",
+  "big_color": "gold",
+  "title": "Le jour où le plus beau Brésil de l'histoire est tombé",
+  "swipe": "L'histoire"
+ },
+ "slides": [
+  {
+   "tag": "MONDIAL 1982 · 2e TOUR",
+   "big": "0 but.",
+   "body": "Paolo Rossi n'a pas encore marqué du tournoi. En face : Zico, Sócrates, Falcão. Un nul suffit au Brésil.",
+   "color": "blue",
+   "size": 95
+  },
+  {
+   "tag": "5 JUILLET 1982 · BARCELONE",
+   "big": "2-2",
+   "body": "Rossi marque à la 5e, Sócrates égalise. Rossi remet ça à la 25e, Falcão égalise à la 68e. Le Brésil est qualifié.",
+   "color": "gold",
+   "size": 95
+  },
+  {
+   "tag": "74e MINUTE",
+   "big": "3-2",
+   "body": "Corner, cafouillage, Rossi encore. Triplé. Le Brésil est éliminé.",
+   "color": "red",
+   "size": 95
+  },
+  {
+   "tag": "ET APRÈS ?",
+   "big": "6 buts.",
+   "body": "Rossi marque aussi en finale (3-1 contre la RFA). Champion du monde, meilleur buteur, meilleur joueur et Ballon d'Or 1982.",
+   "color": "teal",
+   "size": 90
+  }
+ ],
+ "end_title": "Le plus beau Brésil de l'histoire, c'était celui de 1982 ?",
+ "end_sub": "Oui ou non en commentaire.",
+ "follow": "une histoire de foot folle chaque jour",
+ "sources": [
+  "https://inside.fifa.com/fr/news/beau-bresil-incline-lors-soiree-rossi-512262",
+  "https://africa.espn.com/espn/story/_/id/23448947/world-cup-moments-hat-trick-hero-rossi",
+  "https://en.wikipedia.org/wiki/Paolo_Rossi"
+ ],
+ "caption": "Zico, Sócrates, Falcão… et un homme à 0 but qui a tout cassé 😳👇\n#bresil #italie #coupedumonde #histoiredufoot #football #foot #footballtiktok #pourtoi"
+}

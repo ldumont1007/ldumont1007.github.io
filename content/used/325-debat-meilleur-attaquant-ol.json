@@ -1,0 +1,51 @@
+{
+ "format": "vote",
+ "cover": {
+  "tag": "DÉBAT · OLYMPIQUE LYONNAIS",
+  "title": "Le plus grand attaquant de l'histoire de l'OL ?",
+  "sub": "Un double meilleur buteur, un futur Ballon d'Or et le roi des buts modernes. Tu votes qui ?"
+ },
+ "candidates": [
+  {
+   "name": "Sonny Anderson",
+   "short": "ANDERSON",
+   "color": "violet",
+   "sub": " ",
+   "facts": [
+    "Meilleur buteur de D1 en 2000 et en 2001 avec l'OL.",
+    "Champion en 2002 et 2003 : les 2 premiers titres de la série de 7."
+   ]
+  },
+  {
+   "name": "Karim Benzema",
+   "short": "BENZEMA",
+   "color": "blue",
+   "sub": " ",
+   "facts": [
+    "Formé au club, 4 titres de champion avec l'OL.",
+    "2007-08 : meilleur buteur (20 buts) et meilleur joueur de L1."
+   ]
+  },
+  {
+   "name": "Alexandre Lacazette",
+   "short": "LACAZETTE",
+   "color": "red",
+   "sub": " ",
+   "facts": [
+    "201 buts avec l'OL : 2e meilleur buteur de l'histoire du club.",
+    "Meilleur buteur de L1 2014-15 avec 27 buts."
+   ]
+  }
+ ],
+ "end_sub": "Anderson, Benzema ou Lacazette ? Réponds en commentaire.",
+ "end_note": "Et Di Nallo, le recordman (222 buts) ?",
+ "follow": "un nouveau débat foot chaque jour",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sonny_Anderson",
+  "https://en.wikipedia.org/wiki/Karim_Benzema",
+  "https://fr.soccerway.com/actualites/football-ligue-1-lacazette-fait-ses-adieux-a-lyon-avec-ses-200-et-201-buts-avec-l-ol/UqM6Jvhd",
+  "https://www.rtbf.be/article/lacazette-sacre-meilleur-joueur-du-championnat-de-france-8982908",
+  "https://www.maxifoot.fr/classement-buteur-ligue-1-france-2015.htm"
+ ],
+ "caption": "Anderson, Benzema ou Lacazette : le plus grand attaquant de l'OL ? 🦁👇\n#ol #olympiquelyonnais #ligue1 #benzema #lacazette #debatfoot #football #foot #footballtiktok #pourtoi"
+}
